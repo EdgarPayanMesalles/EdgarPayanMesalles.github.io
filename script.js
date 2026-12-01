@@ -28,6 +28,20 @@
   function restart() { clearInterval(timer); if (!reduceMotion) timer = setInterval(() => show(current + 1), 5500); }
   restart();
 
+
+  /* ---------- Underline the section you're in (like Derek's active link) ---------- */
+  const navLinks = [...document.querySelectorAll('.topbar-links a')];
+  const sections = navLinks.map(a => document.querySelector(a.getAttribute('href')));
+  function setActive() {
+    const y = window.scrollY + window.innerHeight * 0.35;
+    let idx = -1;
+    sections.forEach((s, i) => { if (s && s.offsetTop <= y) idx = i; });
+    navLinks.forEach((a, i) => a.classList.toggle('is-active', i === idx));
+  }
+  window.addEventListener('scroll', setActive, { passive: true });
+  window.addEventListener('resize', setActive);
+  setActive();
+
   /* ---------- Viewer (works for any list of projects) ---------- */
   const viewer = document.getElementById('viewer');
   const vImages = document.getElementById('v-images');
