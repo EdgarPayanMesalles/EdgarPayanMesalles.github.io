@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tu Nombre — Game Artist</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(circle at 30% 20%, #1e1b3a, #0b0a14 70%);
+      color: #f2f0ff;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      text-align: center;
+      padding: 24px;
+    }
+    h1 {
+      font-size: clamp(2.2rem, 7vw, 4.5rem);
+      letter-spacing: -0.02em;
+      margin-bottom: 0.4em;
+    }
+    p {
+      font-size: clamp(1rem, 2.5vw, 1.3rem);
+      color: #b8b3d9;
+    }
+    .pulse {
+      display: inline-block;
+      width: 10px; height: 10px;
+      border-radius: 50%;
+      background: #8b7bff;
+      margin-right: 10px;
+      animation: pulse 1.6s infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.3; transform: scale(0.7); }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Tu Nombre</h1>
+    <p><span class="pulse"></span>Game Artist · Portfolio en construcción</p>
+  </main>
+</body>
+</html>
