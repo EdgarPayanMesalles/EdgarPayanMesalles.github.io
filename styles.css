@@ -165,7 +165,7 @@ body.no-scroll { overflow: hidden; }
   .panel .monogram { width: 44px; height: 44px; }
   .panel-nav { grid-template-columns: repeat(3, auto); gap: 10px 22px; }
   .panel-nav a { font-size: .72rem; letter-spacing: .16em; }
-  .topbar-links a { text-decoration: none; font-weight: 500; font-size: .875rem; letter-spacing: .2em; text-transform: uppercase; color: rgba(255,255,255,.55); padding-bottom: 2px; border-bottom: 1px solid transparent; transition: color .2s, border-color .2s; }
+  .topbar-links a { font-size: .72rem; letter-spacing: .14em; }
   .card-info { opacity: 1; background: linear-gradient(0deg, rgba(239,232,225,.95) 0%, rgba(239,232,225,0) 55%); justify-content: flex-end; padding: 14px; }
   .card-info h3 { font-size: 1rem; }
   .card-info span { display: none; }
