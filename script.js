@@ -28,11 +28,6 @@
   function restart() { clearInterval(timer); if (!reduceMotion) timer = setInterval(() => show(current + 1), 5500); }
   restart();
 
-  /* ---------- Sticky bar after the hero ---------- */
-  const topbar = document.getElementById('topbar');
-  const hero = document.querySelector('.hero');
-  new IntersectionObserver(([e]) => topbar.classList.toggle('is-visible', !e.isIntersecting), { threshold: 0.05 }).observe(hero);
-
   /* ---------- Viewer (works for any list of projects) ---------- */
   const viewer = document.getElementById('viewer');
   const vImages = document.getElementById('v-images');
