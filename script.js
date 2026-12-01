@@ -1,51 +1,42 @@
 (function () {
   const projects = window.PROJECTS || [];
   const grid = document.getElementById('grid');
+  const gamesList = document.getElementById('games-list');
   const filters = document.querySelectorAll('.filter[data-filter]');
-  let visible = projects.slice();
+  const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   document.getElementById('year').textContent = new Date().getFullYear();
 
-  /* ---------- Hero slideshow ---------- */
+  /* ---------- Hero slideshow with dots ---------- */
   const slides = document.querySelectorAll('.slide');
-  let current = 0;
-  if (slides.length > 1 && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    setInterval(() => {
-      slides[current].classList.remove('is-active');
-      current = (current + 1) % slides.length;
-      slides[current].classList.add('is-active');
-    }, 5500);
+  const dotsBox = document.querySelector('.slide-dots');
+  let current = 0, timer;
+  slides.forEach((_, i) => {
+    const b = document.createElement('button');
+    b.setAttribute('aria-label', 'Show image ' + (i + 1));
+    if (i === 0) b.classList.add('is-active');
+    b.addEventListener('click', () => { show(i); restart(); });
+    dotsBox.appendChild(b);
+  });
+  dotsBox.removeAttribute('aria-hidden');
+  const dots = dotsBox.querySelectorAll('button');
+  function show(i) {
+    slides[current].classList.remove('is-active'); dots[current].classList.remove('is-active');
+    current = (i + slides.length) % slides.length;
+    slides[current].classList.add('is-active'); dots[current].classList.add('is-active');
   }
+  function restart() { clearInterval(timer); if (!reduceMotion) timer = setInterval(() => show(current + 1), 5500); }
+  restart();
 
-  /* ---------- Grid ---------- */
-  function render(filter) {
-    visible = filter === 'all' ? projects.slice() : projects.filter(p => p.cats.includes(filter));
-    grid.innerHTML = '';
-    visible.forEach((p, i) => {
-      const card = document.createElement('article');
-      card.className = 'card';
-      card.tabIndex = 0;
-      card.style.animationDelay = Math.min(i * 40, 600) + 'ms';
-      card.innerHTML =
-        '<img src="' + p.cover + '" alt="' + p.title.replace(/"/g, '&quot;') + '" loading="lazy">' +
-        '<div class="card-info"><h3></h3><span>— view —</span></div>';
-      card.querySelector('h3').textContent = p.title;
-      card.addEventListener('click', () => open(i));
-      card.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(i); } });
-      grid.appendChild(card);
-    });
-  }
+  /* ---------- Sticky bar after the hero ---------- */
+  const topbar = document.getElementById('topbar');
+  const hero = document.querySelector('.hero');
+  new IntersectionObserver(([e]) => topbar.classList.toggle('is-visible', !e.isIntersecting), { threshold: 0.05 }).observe(hero);
 
-  filters.forEach(btn => btn.addEventListener('click', () => {
-    filters.forEach(b => b.classList.remove('is-active'));
-    btn.classList.add('is-active');
-    render(btn.dataset.filter);
-  }));
-
-  /* ---------- Project viewer ---------- */
+  /* ---------- Viewer (works for any list of projects) ---------- */
   const viewer = document.getElementById('viewer');
   const vImages = document.getElementById('v-images');
-  let openIndex = -1;
+  let list = [], openIndex = -1, returnFocus = null;
 
   function linkify(text) {
     const div = document.createElement('div');
@@ -53,9 +44,11 @@
     return div.innerHTML.replace(/(https?:\/\/[^\s]+)/g, '<a href="$1" target="_blank" rel="noopener">$1</a>');
   }
 
-  function open(i) {
-    openIndex = (i + visible.length) % visible.length;
-    const p = visible[openIndex];
+  function open(items, i, from) {
+    list = items;
+    openIndex = (i + list.length) % list.length;
+    if (from) returnFocus = from;
+    const p = list[openIndex];
     document.getElementById('v-tag').textContent = p.tag;
     document.getElementById('v-title').textContent = p.title;
     document.getElementById('v-desc').innerHTML = linkify(p.desc);
@@ -78,25 +71,65 @@
   function close() {
     viewer.hidden = true;
     document.body.classList.remove('no-scroll');
-    history.replaceState(null, '', '#work');
-    const cards = grid.querySelectorAll('.card');
-    if (cards[openIndex]) cards[openIndex].focus({ preventScroll: true });
+    history.replaceState(null, '', location.pathname + location.search);
+    if (returnFocus) returnFocus.focus({ preventScroll: true });
   }
 
   document.getElementById('v-close').addEventListener('click', close);
-  document.getElementById('v-prev').addEventListener('click', () => open(openIndex - 1));
-  document.getElementById('v-next').addEventListener('click', () => open(openIndex + 1));
+  document.getElementById('v-prev').addEventListener('click', () => open(list, openIndex - 1));
+  document.getElementById('v-next').addEventListener('click', () => open(list, openIndex + 1));
   document.addEventListener('keydown', e => {
     if (viewer.hidden) return;
     if (e.key === 'Escape') close();
-    if (e.key === 'ArrowRight') open(openIndex + 1);
-    if (e.key === 'ArrowLeft') open(openIndex - 1);
+    if (e.key === 'ArrowRight') open(list, openIndex + 1);
+    if (e.key === 'ArrowLeft') open(list, openIndex - 1);
   });
 
-  render('all');
+  function clickable(el, items, i) {
+    el.tabIndex = 0;
+    el.addEventListener('click', () => open(items, i, el));
+    el.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(items, i, el); } });
+  }
+
+  /* ---------- Portfolio grid ---------- */
+  function renderGrid(filter) {
+    const items = filter === 'all' ? projects.slice() : projects.filter(p => p.cats.includes(filter));
+    grid.innerHTML = '';
+    items.forEach((p, i) => {
+      const card = document.createElement('article');
+      card.className = 'card';
+      card.style.animationDelay = Math.min(i * 40, 600) + 'ms';
+      card.innerHTML = '<img loading="lazy" alt=""><div class="card-info"><h3></h3><span>— view —</span></div>';
+      card.querySelector('img').src = p.cover;
+      card.querySelector('img').alt = p.title;
+      card.querySelector('h3').textContent = p.title;
+      clickable(card, items, i);
+      grid.appendChild(card);
+    });
+  }
+  filters.forEach(btn => btn.addEventListener('click', () => {
+    filters.forEach(b => b.classList.remove('is-active'));
+    btn.classList.add('is-active');
+    renderGrid(btn.dataset.filter);
+  }));
+  renderGrid('all');
+
+  /* ---------- Games ---------- */
+  const games = projects.filter(p => p.cats.includes('games'));
+  games.forEach((p, i) => {
+    const el = document.createElement('article');
+    el.className = 'game';
+    el.innerHTML = '<div class="game-img"><img loading="lazy" alt=""></div><h3></h3><p></p>';
+    el.querySelector('img').src = p.cover;
+    el.querySelector('img').alt = p.title;
+    el.querySelector('h3').textContent = p.title;
+    el.querySelector('p').textContent = p.tag;
+    clickable(el, games, i);
+    gamesList.appendChild(el);
+  });
 
   /* Open a project directly from a shared link like .../#988gzo */
   const hash = location.hash.slice(1);
-  const fromHash = visible.findIndex(p => p.id === hash);
-  if (fromHash >= 0) open(fromHash);
+  const fromHash = projects.findIndex(p => p.id === hash);
+  if (fromHash >= 0) open(projects, fromHash);
 })();

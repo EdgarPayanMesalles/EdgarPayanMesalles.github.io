@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Edgar Payan Mesalles — Game Artist</title>
-  <meta name="description" content="Edgar Payan Mesalles — Game artist from Barcelona. Character design, UI, animation, VFX and 3D for mobile and PC games.">
-  <meta property="og:title" content="Edgar Payan Mesalles — Game Artist">
+  <title>Edgar Payan Mesalles — General Game Artist</title>
+  <meta name="description" content="Edgar Payan Mesalles — General game artist from Barcelona. Character design, UI, animation, VFX and 3D for mobile and PC games.">
+  <meta property="og:title" content="Edgar Payan Mesalles — General Game Artist">
   <meta property="og:description" content="Character design, UI, animation, VFX and 3D for games.">
   <meta property="og:image" content="https://cdna.artstation.com/p/assets/images/images/075/820/638/large/edgar-payan-mesalles-sadasdasdas22.jpg?1715532478">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -15,7 +15,7 @@
 </head>
 <body>
 
-  <!-- ===== HERO: big & simple ===== -->
+  <!-- ===== HERO: full-screen art + vertical dark panel ===== -->
   <header class="hero" id="top">
     <div class="hero-slides" aria-hidden="true">
       <div class="slide is-active" style="background-image:url('https://cdna.artstation.com/p/assets/images/images/075/820/638/large/edgar-payan-mesalles-sadasdasdas22.jpg?1715532478')"></div>
@@ -23,45 +23,96 @@
       <div class="slide" style="background-image:url('https://cdnb.artstation.com/p/assets/images/images/018/983/409/large/edgar-payan-mesalles-highresscreenshot00033.jpg?1561501166')"></div>
       <div class="slide" style="background-image:url('https://cdnb.artstation.com/p/assets/images/images/019/053/875/large/edgar-payan-mesalles-vinfm1.jpg?1561820646')"></div>
     </div>
-    <div class="hero-shade"></div>
 
-    <nav class="hero-bar">
-      <a href="#top" class="logo">Edgar Payan Mesalles</a>
-      <div class="hero-links">
-        <a href="#work">Work</a>
+    <aside class="panel">
+      <a href="#top" class="panel-id">
+        <div class="monogram">EP</div>
+        <h1>Edgar Payan Mesalles</h1>
+        <p class="role">General Game Artist</p>
+      </a>
+      <nav class="panel-nav" aria-label="Sections">
+        <a href="#portfolio">Portfolio</a>
+        <a href="#games">Games</a>
+        <a href="#experience">Experience</a>
         <a href="#about">About</a>
         <a href="#contact">Contact</a>
+      </nav>
+      <div class="panel-social">
+        <a href="https://www.artstation.com/edgarpayanmesalles" target="_blank" rel="noopener">ArtStation</a>
+        <a href="https://es.linkedin.com/in/edgar-payan-mesalles-9863b1118" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://www.instagram.com/ed.payan/" target="_blank" rel="noopener">Instagram</a>
       </div>
-    </nav>
+    </aside>
 
-    <div class="hero-text">
-      <h1>Edgar<br>Payan<br>Mesalles</h1>
-      <p>Game Artist — characters, UI, animation &amp; 3D</p>
-    </div>
-
-    <a href="#work" class="scroll-cue" aria-label="Scroll to work">
-      <span>See my work</span>
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
-    </a>
+    <div class="slide-dots" aria-hidden="true"></div>
   </header>
 
-  <!-- ===== MAIN: Derek-style header + categories + grid ===== -->
+  <!-- Sticky bar that appears after the hero -->
+  <nav class="topbar" id="topbar" aria-label="Sections">
+    <a href="#top" class="topbar-name">Edgar Payan Mesalles <span>· General Game Artist</span></a>
+    <div class="topbar-links">
+      <a href="#portfolio">Portfolio</a>
+      <a href="#games">Games</a>
+      <a href="#experience">Experience</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
   <main>
-    <section class="masthead" id="work">
-      <div class="masthead-id">
-        <div class="monogram">EP</div>
-        <p class="tagline">Edgar Payan Mesalles // Game Artist // Character Design // UI // Animation // 3D</p>
+    <!-- ===== PORTFOLIO ===== -->
+    <section class="section" id="portfolio">
+      <div class="section-head">
+        <h2>Portfolio</h2>
+        <nav class="filters" aria-label="Filter projects">
+          <button class="filter is-active" data-filter="all">All</button>
+          <button class="filter" data-filter="2d">2D</button>
+          <button class="filter" data-filter="3d">3D</button>
+        </nav>
       </div>
-      <nav class="filters" aria-label="Filter projects">
-        <button class="filter is-active" data-filter="all">All</button>
-        <button class="filter" data-filter="games">Games</button>
-        <button class="filter" data-filter="3d">3D</button>
-        <button class="filter" data-filter="2d">2D</button>
-        <a class="filter" href="#about">About</a>
-      </nav>
+      <div class="grid" id="grid" aria-live="polite"></div>
     </section>
 
-    <section class="grid" id="grid" aria-live="polite"></section>
+    <!-- ===== GAMES ===== -->
+    <section class="section section-alt" id="games">
+      <div class="section-head">
+        <h2>Games</h2>
+        <p class="section-sub">Shipped titles and game projects I've worked on.</p>
+      </div>
+      <div class="games" id="games-list"></div>
+    </section>
+
+    <!-- ===== EXPERIENCE ===== -->
+    <section class="section" id="experience">
+      <div class="section-head">
+        <h2>Experience</h2>
+      </div>
+      <ol class="timeline">
+        <li>
+          <h3>TellmeWow</h3>
+          <p class="job-role">Lead Artist &amp; Game Designer</p>
+          <p>Main designer and artist on the Party Games IP and the Deal or No Deal GO! mobile game: game design, UI/UX, 2D and 3D art, characters, animation and FX.</p>
+          <p class="job-games">Deal or No Deal GO! · Super Monster Party · Party Ludo</p>
+        </li>
+        <li>
+          <h3>Edujoy Educational Games</h3>
+          <p class="job-role">Game Designer &amp; Artist</p>
+          <p>Main designer and artist on several mobile games for kids, from game design and UI to characters, animation and effects.</p>
+          <p class="job-games">Tiny Friends Dinosaurs · 2 Player Tiny Adventure · My Hair Salon · Smart Brain · Jake and the Cake Factory</p>
+        </li>
+        <li>
+          <h3>The Breach Studios <span>· Barcelona</span></h3>
+          <p class="job-role">Game Artist</p>
+          <p>2D art for mobile games, 3D hard surface props for The Harvest, and game proposals and prototypes.</p>
+          <p class="job-games">The Harvest · Merge Soccer League · Angry Birds Merge (proposal)</p>
+        </li>
+        <li>
+          <h3>Education</h3>
+          <p class="job-role">Video Game Design · Graphic Design · Interactive &amp; 3D Environments</p>
+          <p>Awards for the student game <em>Valhalla Is Not For Me</em>: Best Videogame 2017 (Tecnogames, Pompeu Fabra) and Best Videogame 2018 (ArqFest, Pompeu Fabra).</p>
+        </li>
+      </ol>
+    </section>
 
     <!-- ===== ABOUT ===== -->
     <section class="about" id="about">
@@ -71,11 +122,10 @@
       <div class="about-text">
         <h2>About</h2>
         <p class="lead">I've wanted to make video games since I was a kid — I designed my first one on paper when I was 8.</p>
-        <p>I grew up near Barcelona and have spent more than 5 years in the games industry, mostly on mobile games, at studios like TellmeWow, Edujoy and The Breach Studios. My work covers character concept, design and animation, plus UI, VFX and 3D.</p>
-        <p>I studied Video Game Design, Graphic Design and Interactive &amp; 3D Environments, and I'm always learning new skills and sharing them with my team.</p>
+        <p>I grew up near Barcelona and have spent more than 5 years in the games industry, mostly on mobile games. As a general game artist I cover character concept, design and animation, plus UI, VFX and 3D.</p>
+        <p>I'm always learning new skills and sharing them with my team.</p>
         <ul class="highlights">
           <li><strong>Best Basque Game 2022</strong> — Party Games</li>
-          <li><strong>Best Videogame 2017 &amp; 2018</strong> — Valhalla Is Not For Me</li>
           <li><strong>Tools</strong> — Photoshop, Illustrator, Blender, 3ds Max, ZBrush, Marmoset Toolbag, Unreal Engine</li>
         </ul>
       </div>
