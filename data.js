@@ -170,15 +170,72 @@ window.PROJECTS = [
   "url": "https://www.artstation.com/edgarpayanmesalles"
  },
  {
+  "id": "twd-aftermath",
+  "title": "The Walking Dead: Aftermath",
+  "tag": "Mobile game · Action",
+  "studio": "Swift Games · Action",
+  "rating": "5.0",
+  "cats": [
+   "games"
+  ],
+  "cover": "assets/aistudio/twdicon_384664bd.webp",
+  "banner": "assets/aistudio/lvls2_f625de6e.png",
+  "images": [
+   "assets/aistudio/lvls2_f625de6e.png"
+  ],
+  "desc": "The Walking Dead: Aftermath by Swift Games.",
+  "url": "https://www.artstation.com/edgarpayanmesalles",
+  "hidden": true
+ },
+ {
+  "id": "zombie-zappers",
+  "title": "Zombie Zappers",
+  "tag": "Mobile game · Arcade",
+  "studio": "Swift Games · Arcade",
+  "rating": "4.8",
+  "cats": [
+   "games"
+  ],
+  "cover": "assets/aistudio/zzicono_3413f408.png",
+  "banner": "assets/aistudio/zzportada_7df560dd.png",
+  "images": [
+   "assets/aistudio/zzportada_7df560dd.png"
+  ],
+  "desc": "Zombie Zappers by Swift Games.",
+  "url": "https://www.artstation.com/edgarpayanmesalles",
+  "hidden": true
+ },
+ {
+  "id": "match-heroes-game",
+  "title": "Match Heroes",
+  "tag": "Mobile game · Puzzles",
+  "studio": "Swift Games · Puzzles",
+  "rating": "4.6",
+  "cats": [
+   "games"
+  ],
+  "cover": "assets/aistudio/machicon_b66225c8.png",
+  "banner": "assets/aistudio/macheroportrait_348d9932.png",
+  "images": [
+   "assets/aistudio/macheroportrait_348d9932.png"
+  ],
+  "desc": "Match Heroes by Swift Games.",
+  "url": "https://www.artstation.com/edgarpayanmesalles",
+  "hidden": true
+ },
+ {
   "id": "988gzo",
   "title": "Deal or No Deal GO!",
   "tag": "Mobile game · Art lead",
+  "studio": "Tellmewow · Casual",
+  "rating": "4.5",
   "cats": [
    "games",
    "3d",
    "2d"
   ],
-  "cover": "https://cdna.artstation.com/p/assets/covers/images/083/643/204/large/edgar-payan-mesalles-edgar-payan-mesalles-captura-de-pantalla-2024-10-20-183254.jpg?1736440423",
+  "cover": "assets/aistudio/dndgo_d063f3ce.png",
+  "banner": "assets/aistudio/dndportada_d6f2608e.png",
   "images": [
    "https://cdna.artstation.com/p/assets/images/images/083/671/730/large/edgar-payan-mesalles-main.jpg?1736506169",
    "https://cdna.artstation.com/p/assets/images/images/083/671/724/large/edgar-payan-mesalles-build.jpg?1736506160",
@@ -202,11 +259,14 @@ window.PROJECTS = [
   "id": "6NmOyW",
   "title": "Party Ludo",
   "tag": "Mobile game · Lead artist & designer",
+  "studio": "Tellmewow · Casual",
+  "rating": "4.7",
   "cats": [
    "games",
    "2d"
   ],
-  "cover": "https://cdnb.artstation.com/p/assets/covers/images/075/820/647/large/edgar-payan-mesalles-edgar-payan-mesalles-iconoparty.jpg?1715532491",
+  "cover": "assets/aistudio/web5_63857c44.jpg",
+  "banner": "assets/aistudio/ludoscreen_ce0e125f.jpg",
   "images": [
    "https://cdna.artstation.com/p/assets/images/images/075/820/638/large/edgar-payan-mesalles-sadasdasdas22.jpg?1715532478",
    "https://cdna.artstation.com/p/assets/images/images/077/899/006/large/edgar-payan-mesalles-screenshot1.jpg?1720637752",
@@ -230,14 +290,17 @@ window.PROJECTS = [
  },
  {
   "id": "PeKWDZ",
-  "title": "Super Monster Party — Update",
+  "title": "Party Games",
   "tag": "Mobile game · Best Basque Game 2022",
+  "studio": "Tellmewow · Party",
+  "rating": "5.0",
   "cats": [
    "games",
    "3d",
    "2d"
   ],
-  "cover": "https://cdnb.artstation.com/p/assets/covers/images/059/554/625/large/edgar-payan-mesalles-edgar-payan-mesalles-edgar-payan-mesalles-iconv2-4.jpg?1676634689",
+  "cover": "assets/aistudio/pgicon_9924513e.png",
+  "banner": "assets/aistudio/pgportada_b4410037.jpg",
   "images": [
    "https://cdna.artstation.com/p/assets/images/images/055/946/720/large/edgar-payan-mesalles-poster-2-rgb.jpg?1668094558",
    "https://cdna.artstation.com/p/assets/images/images/055/946/862/large/edgar-payan-mesalles-partygames-poster-cmyk.jpg?1668094757",
@@ -336,7 +399,8 @@ window.PROJECTS = [
   ],
   "desc": "Party Games (Super Monster Party) is a casual game for kids developed by TellmeWow. Play with up to 4 friends or bots on a big board, Mario Party style, with a fun mini game every time a player moves.\n\nI was the main designer and artist on the project (game design, UI design, UX, 2D design, 3D modeling, character design, animations and FX).",
   "url": "https://www.artstation.com/artwork/xYOD9O",
-  "hidden": true
+  "hidden": true,
+  "gamesHidden": true
  },
  {
   "id": "vDgYVA",
@@ -363,7 +427,8 @@ window.PROJECTS = [
   ],
   "desc": "My first 3D animation and one of my first times using Blender. I'm pretty happy with the outcome.\n\nThe video is from one of my games at TellmeWow.",
   "url": "https://www.artstation.com/artwork/vDgYVA",
-  "hidden": true
+  "hidden": true,
+  "gamesHidden": true
  },
  {
   "id": "ob9lqO",
@@ -373,7 +438,8 @@ window.PROJECTS = [
    "games",
    "2d"
   ],
-  "cover": "https://cdna.artstation.com/p/assets/covers/images/075/820/448/large/edgar-payan-mesalles-edgar-payan-mesalles-iconooo.jpg?1715532155",
+  "cover": "assets/aistudio/iconwd_0ed385c5.png",
+  "banner": "assets/aistudio/wdport_4d774b71.jpg",
   "images": [
    "https://cdnb.artstation.com/p/assets/images/images/062/689/229/large/edgar-payan-mesalles-iconhd.jpg?1683725815",
    "https://cdna.artstation.com/p/assets/images/images/075/819/320/original/edgar-payan-mesalles-isabel-win.gif?1715529672",
@@ -399,31 +465,33 @@ window.PROJECTS = [
   ],
   "desc": "Character designs, animations and art for the mobile game World Domination.",
   "url": "https://www.artstation.com/artwork/ob9lqO",
-  "hidden": true
+  "hidden": true,
+  "studio": "Tellmewow · Strategy",
+  "rating": "4.6"
  },
  {
-  "id": "nE9Dmo",
-  "title": "Tiny Friends Dinosaurs",
-  "tag": "Mobile game · Own concept",
+  "id": "wrrwBw",
+  "title": "2 Player Games",
+  "tag": "Mobile game · UI & art",
   "cats": [
    "games",
    "2d"
   ],
-  "cover": "https://cdnb.artstation.com/p/assets/covers/images/055/375/597/large/edgar-payan-mesalles-edgar-payan-mesalles-dinosicon.jpg?1666798768",
+  "cover": "https://cdnb.artstation.com/p/assets/covers/images/081/777/001/large/edgar-payan-mesalles-edgar-payan-mesalles-2players.jpg?1731196698",
   "images": [
-   "https://cdnb.artstation.com/p/assets/images/images/054/396/659/large/edgar-payan-mesalles-dinomenu.jpg?1664442618",
-   "https://cdnb.artstation.com/p/assets/images/images/055/374/583/large/edgar-payan-mesalles-dinorasca-design.jpg?1666797194",
-   "https://cdnb.artstation.com/p/assets/images/images/055/945/949/large/edgar-payan-mesalles-dinopuzzle3-design.jpg?1668093554",
-   "https://cdnb.artstation.com/p/assets/images/images/054/396/689/large/edgar-payan-mesalles-dinocolors-design.jpg?1664442581",
-   "https://cdnb.artstation.com/p/assets/images/images/054/396/647/large/edgar-payan-mesalles-dinoeating-design3.jpg?1664442518",
-   "https://cdna.artstation.com/p/assets/images/images/054/396/652/large/edgar-payan-mesalles-dinoinfo-design.jpg?1664442527",
-   "https://cdnb.artstation.com/p/assets/images/images/054/396/663/large/edgar-payan-mesalles-dinomuseum-design6.jpg?1664442542",
-   "https://cdna.artstation.com/p/assets/images/images/054/396/674/large/edgar-payan-mesalles-dinotransi-design3.jpg?1664442557",
-   "https://cdnb.artstation.com/p/assets/images/images/054/396/681/large/edgar-payan-mesalles-todos.jpg?1664442567"
+   "https://cdna.artstation.com/p/assets/images/images/081/776/812/large/edgar-payan-mesalles-aaaaaaa.jpg?1731195688",
+   "https://cdnb.artstation.com/p/assets/images/images/081/773/815/large/edgar-payan-mesalles-dan-qian-ui-inventory2.jpg?1731184446",
+   "https://cdnb.artstation.com/p/assets/images/images/081/773/985/large/edgar-payan-mesalles-aaa.jpg?1731185013",
+   "https://cdna.artstation.com/p/assets/images/images/081/776/712/large/edgar-payan-mesalles-aaaaa.jpg?1731194982",
+   "https://cdna.artstation.com/p/assets/images/images/081/773/980/large/edgar-payan-mesalles-aaaa.jpg?1731185002",
+   "https://cdna.artstation.com/p/assets/images/images/081/776/754/large/edgar-payan-mesalles-aaaaaa.jpg?1731195194"
   ],
-  "desc": "Tiny Friends Dinosaurs is a mobile game for kids, and the project was my own idea: as a kid I loved dinosaurs, and here it is! I made all the scenes, dinosaurs, animations, effects, screens and UI.\n\nNow I can say that I worked drawing dinosaurs... my inner child is really happy about it.",
-  "url": "https://www.artstation.com/artwork/nE9Dmo",
-  "hidden": true
+  "desc": "UI and art remake for a collection of 2 player mobile games.",
+  "url": "https://www.artstation.com/artwork/wrrwBw",
+  "hidden": true,
+  "studio": "Tellmewow · Party",
+  "rating": "4.7",
+  "banner": "assets/aistudio/2playerport_d61ea93e.png"
  },
  {
   "id": "w8BgBw",
@@ -458,27 +526,6 @@ window.PROJECTS = [
   "hidden": true
  },
  {
-  "id": "wrrwBw",
-  "title": "2 Player Games Remake",
-  "tag": "Mobile game · UI & art",
-  "cats": [
-   "games",
-   "2d"
-  ],
-  "cover": "https://cdnb.artstation.com/p/assets/covers/images/081/777/001/large/edgar-payan-mesalles-edgar-payan-mesalles-2players.jpg?1731196698",
-  "images": [
-   "https://cdna.artstation.com/p/assets/images/images/081/776/812/large/edgar-payan-mesalles-aaaaaaa.jpg?1731195688",
-   "https://cdnb.artstation.com/p/assets/images/images/081/773/815/large/edgar-payan-mesalles-dan-qian-ui-inventory2.jpg?1731184446",
-   "https://cdnb.artstation.com/p/assets/images/images/081/773/985/large/edgar-payan-mesalles-aaa.jpg?1731185013",
-   "https://cdna.artstation.com/p/assets/images/images/081/776/712/large/edgar-payan-mesalles-aaaaa.jpg?1731194982",
-   "https://cdna.artstation.com/p/assets/images/images/081/773/980/large/edgar-payan-mesalles-aaaa.jpg?1731185002",
-   "https://cdna.artstation.com/p/assets/images/images/081/776/754/large/edgar-payan-mesalles-aaaaaa.jpg?1731195194"
-  ],
-  "desc": "UI and art remake for a collection of 2 player mobile games.",
-  "url": "https://www.artstation.com/artwork/wrrwBw",
-  "hidden": true
- },
- {
   "id": "eRRreZ",
   "title": "Wordsearch",
   "tag": "Mobile game · UI design",
@@ -486,7 +533,7 @@ window.PROJECTS = [
    "games",
    "2d"
   ],
-  "cover": "https://cdnb.artstation.com/p/assets/covers/images/081/118/787/large/edgar-payan-mesalles-edgar-payan-mesalles-captura-de-pantalla-2024-10-20-183254.jpg?1729442095",
+  "cover": "assets/aistudio/wsico_2a60f4ab.png",
   "images": [
    "https://cdnb.artstation.com/p/assets/images/images/081/116/697/large/edgar-payan-mesalles-1.jpg?1729436823",
    "https://cdnb.artstation.com/p/assets/images/images/081/116/699/large/edgar-payan-mesalles-2.jpg?1729436830",
@@ -498,7 +545,10 @@ window.PROJECTS = [
   ],
   "desc": "Wordsearch is a casual game for mobile devices. I designed the game's UI. The backgrounds were generated using AI to speed up the process, while everything else was created in Photoshop and Illustrator.",
   "url": "https://www.artstation.com/artwork/eRRreZ",
-  "hidden": true
+  "hidden": true,
+  "studio": "Tellmewow · Puzzles",
+  "rating": "4.5",
+  "banner": "assets/aistudio/wsport_87c76ca5.jpg"
  },
  {
   "id": "EaYrNK",
@@ -558,6 +608,30 @@ window.PROJECTS = [
   ],
   "desc": "My Hair Salon is a casual game for kids developed by Edujoy Educational Games.\n\nI was the main designer and artist on the project (game design, UI design, UX, 2D design, character design, animations and FX).",
   "url": "https://www.artstation.com/artwork/0n1AYY",
+  "hidden": true
+ },
+ {
+  "id": "nE9Dmo",
+  "title": "Tiny Friends Dinosaurs",
+  "tag": "Mobile game · Own concept",
+  "cats": [
+   "games",
+   "2d"
+  ],
+  "cover": "https://cdnb.artstation.com/p/assets/covers/images/055/375/597/large/edgar-payan-mesalles-edgar-payan-mesalles-dinosicon.jpg?1666798768",
+  "images": [
+   "https://cdnb.artstation.com/p/assets/images/images/054/396/659/large/edgar-payan-mesalles-dinomenu.jpg?1664442618",
+   "https://cdnb.artstation.com/p/assets/images/images/055/374/583/large/edgar-payan-mesalles-dinorasca-design.jpg?1666797194",
+   "https://cdnb.artstation.com/p/assets/images/images/055/945/949/large/edgar-payan-mesalles-dinopuzzle3-design.jpg?1668093554",
+   "https://cdnb.artstation.com/p/assets/images/images/054/396/689/large/edgar-payan-mesalles-dinocolors-design.jpg?1664442581",
+   "https://cdnb.artstation.com/p/assets/images/images/054/396/647/large/edgar-payan-mesalles-dinoeating-design3.jpg?1664442518",
+   "https://cdna.artstation.com/p/assets/images/images/054/396/652/large/edgar-payan-mesalles-dinoinfo-design.jpg?1664442527",
+   "https://cdnb.artstation.com/p/assets/images/images/054/396/663/large/edgar-payan-mesalles-dinomuseum-design6.jpg?1664442542",
+   "https://cdna.artstation.com/p/assets/images/images/054/396/674/large/edgar-payan-mesalles-dinotransi-design3.jpg?1664442557",
+   "https://cdnb.artstation.com/p/assets/images/images/054/396/681/large/edgar-payan-mesalles-todos.jpg?1664442567"
+  ],
+  "desc": "Tiny Friends Dinosaurs is a mobile game for kids, and the project was my own idea: as a kid I loved dinosaurs, and here it is! I made all the scenes, dinosaurs, animations, effects, screens and UI.\n\nNow I can say that I worked drawing dinosaurs... my inner child is really happy about it.",
+  "url": "https://www.artstation.com/artwork/nE9Dmo",
   "hidden": true
  },
  {

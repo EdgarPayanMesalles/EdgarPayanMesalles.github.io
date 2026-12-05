@@ -151,6 +151,7 @@
   renderGrid('all');
 
   /* ---------- Games (Play Store card layout) ---------- */
+  const GAMES_CLICK_ENABLED = false;
   const DEFAULT_GAME_BANNER = 'banner-placeholder.svg';
   const PLACEHOLDER_STUDIOS = [
     'TellmeWow · Casual',
@@ -162,16 +163,13 @@
   ];
   const PLACEHOLDER_RATINGS = ['4.7', '4.5', '4.8', '4.4', '4.6', '4.9'];
 
-  const games = projects.filter(p => p.cats.includes('games'));
+  const games = projects.filter(p => p.cats.includes('games') && !p.gamesHidden);
   games.forEach((p, i) => {
     const el = document.createElement('article');
-    el.className = 'game';
+    el.className = GAMES_CLICK_ENABLED ? 'game' : 'game is-static';
     el.innerHTML =
       '<div class="game-banner">' +
         '<img loading="lazy" alt="">' +
-        '<div class="game-play" aria-hidden="true">' +
-          '<svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>' +
-        '</div>' +
       '</div>' +
       '<div class="game-meta">' +
         '<div class="game-icon"><img loading="lazy" alt=""></div>' +
@@ -194,12 +192,12 @@
     el.querySelector('.game-sub').textContent = p.studio || PLACEHOLDER_STUDIOS[i % PLACEHOLDER_STUDIOS.length];
     el.querySelector('.rating-val').textContent = p.rating || PLACEHOLDER_RATINGS[i % PLACEHOLDER_RATINGS.length];
 
-    clickable(el, games, i);
+    if (GAMES_CLICK_ENABLED) clickable(el, games, i);
     gamesList.appendChild(el);
   });
 
   /* Open a project directly from a shared link like .../#988gzo */
   const hash = location.hash.slice(1);
   const fromHash = projects.findIndex(p => p.id === hash);
-  if (fromHash >= 0) open(projects, fromHash);
+  if ((PORTFOLIO_CLICK_ENABLED || GAMES_CLICK_ENABLED) && fromHash >= 0) open(projects, fromHash);
 })();

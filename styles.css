@@ -118,6 +118,9 @@ section[id] { scroll-margin-top: 64px; }
   background-color: transparent;
   transition: background-color .18s ease;
 }
+.game.is-static {
+  cursor: default;
+}
 .game:hover,
 .game:focus-visible {
   background-color: #f3f3f3;
