@@ -123,16 +123,50 @@
   }));
   renderGrid('all');
 
-  /* ---------- Games ---------- */
+  /* ---------- Games (Play Store card layout) ---------- */
+  const DEFAULT_GAME_BANNER = 'banner-placeholder.svg';
+  const PLACEHOLDER_STUDIOS = [
+    'TellmeWow · Casual',
+    'TellmeWow · Board & Party',
+    'Edujoy Educational Games',
+    'The Breach Studios · Arcade',
+    'Barcelona Indie Studio',
+    'Mobile Arcade · Action'
+  ];
+  const PLACEHOLDER_RATINGS = ['4.7', '4.5', '4.8', '4.4', '4.6', '4.9'];
+
   const games = projects.filter(p => p.cats.includes('games'));
   games.forEach((p, i) => {
     const el = document.createElement('article');
     el.className = 'game';
-    el.innerHTML = '<div class="game-img"><img loading="lazy" alt=""></div><h3></h3><p></p>';
-    el.querySelector('img').src = p.cover;
-    el.querySelector('img').alt = p.title;
+    el.innerHTML =
+      '<div class="game-banner">' +
+        '<img loading="lazy" alt="">' +
+        '<div class="game-play" aria-hidden="true">' +
+          '<svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>' +
+        '</div>' +
+      '</div>' +
+      '<div class="game-meta">' +
+        '<div class="game-icon"><img loading="lazy" alt=""></div>' +
+        '<div class="game-text">' +
+          '<h3></h3>' +
+          '<p class="game-sub"></p>' +
+          '<p class="game-rating"><span class="rating-val"></span><span class="rating-star" aria-hidden="true">★</span></p>' +
+        '</div>' +
+      '</div>';
+
+    const bannerImg = el.querySelector('.game-banner img');
+    bannerImg.src = p.banner || DEFAULT_GAME_BANNER;
+    bannerImg.alt = p.title + ' banner';
+
+    const iconImg = el.querySelector('.game-icon img');
+    iconImg.src = p.cover;
+    iconImg.alt = p.title + ' icon';
+
     el.querySelector('h3').textContent = p.title;
-    el.querySelector('p').textContent = p.tag;
+    el.querySelector('.game-sub').textContent = p.studio || PLACEHOLDER_STUDIOS[i % PLACEHOLDER_STUDIOS.length];
+    el.querySelector('.rating-val').textContent = p.rating || PLACEHOLDER_RATINGS[i % PLACEHOLDER_RATINGS.length];
+
     clickable(el, games, i);
     gamesList.appendChild(el);
   });
