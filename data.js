@@ -179,9 +179,9 @@ window.PROJECTS = [
    "games"
   ],
   "cover": "assets/aistudio/twdicon_384664bd.webp",
-  "banner": "assets/aistudio/lvls2_f625de6e.png",
+  "banner": "assets/aistudio/lvls2_f625de6e.webp",
   "images": [
-   "assets/aistudio/lvls2_f625de6e.png"
+   "assets/aistudio/lvls2_f625de6e.webp"
   ],
   "desc": "The Walking Dead: Aftermath by Swift Games.",
   "url": "https://www.artstation.com/edgarpayanmesalles",
@@ -196,10 +196,10 @@ window.PROJECTS = [
   "cats": [
    "games"
   ],
-  "cover": "assets/aistudio/zzicono_3413f408.png",
-  "banner": "assets/aistudio/zzportada_7df560dd.png",
+  "cover": "assets/aistudio/zzicono_3413f408.webp",
+  "banner": "assets/aistudio/zzportada_7df560dd.webp",
   "images": [
-   "assets/aistudio/zzportada_7df560dd.png"
+   "assets/aistudio/zzportada_7df560dd.webp"
   ],
   "desc": "Zombie Zappers by Swift Games.",
   "url": "https://www.artstation.com/edgarpayanmesalles",
@@ -214,10 +214,10 @@ window.PROJECTS = [
   "cats": [
    "games"
   ],
-  "cover": "assets/aistudio/machicon_b66225c8.png",
-  "banner": "assets/aistudio/macheroportrait_348d9932.png",
+  "cover": "assets/aistudio/machicon_b66225c8.webp",
+  "banner": "assets/aistudio/macheroportrait_348d9932.webp",
   "images": [
-   "assets/aistudio/macheroportrait_348d9932.png"
+   "assets/aistudio/macheroportrait_348d9932.webp"
   ],
   "desc": "Match Heroes by Swift Games.",
   "url": "https://www.artstation.com/edgarpayanmesalles",
@@ -234,8 +234,8 @@ window.PROJECTS = [
    "3d",
    "2d"
   ],
-  "cover": "assets/aistudio/dndgo_d063f3ce.png",
-  "banner": "assets/aistudio/dndportada_d6f2608e.png",
+  "cover": "assets/aistudio/dndgo_d063f3ce.webp",
+  "banner": "assets/aistudio/dndportada_d6f2608e.webp",
   "images": [
    "https://cdna.artstation.com/p/assets/images/images/083/671/730/large/edgar-payan-mesalles-main.jpg?1736506169",
    "https://cdna.artstation.com/p/assets/images/images/083/671/724/large/edgar-payan-mesalles-build.jpg?1736506160",
@@ -266,7 +266,7 @@ window.PROJECTS = [
    "2d"
   ],
   "cover": "assets/aistudio/web5_63857c44.jpg",
-  "banner": "assets/aistudio/ludoscreen_ce0e125f.jpg",
+  "banner": "assets/aistudio/ludoscreen_ce0e125f.webp",
   "images": [
    "https://cdna.artstation.com/p/assets/images/images/075/820/638/large/edgar-payan-mesalles-sadasdasdas22.jpg?1715532478",
    "https://cdna.artstation.com/p/assets/images/images/077/899/006/large/edgar-payan-mesalles-screenshot1.jpg?1720637752",
@@ -299,8 +299,8 @@ window.PROJECTS = [
    "3d",
    "2d"
   ],
-  "cover": "assets/aistudio/pgicon_9924513e.png",
-  "banner": "assets/aistudio/pgportada_b4410037.jpg",
+  "cover": "assets/aistudio/pgicon_9924513e.webp",
+  "banner": "assets/aistudio/pgportada_b4410037.webp",
   "images": [
    "https://cdna.artstation.com/p/assets/images/images/055/946/720/large/edgar-payan-mesalles-poster-2-rgb.jpg?1668094558",
    "https://cdna.artstation.com/p/assets/images/images/055/946/862/large/edgar-payan-mesalles-partygames-poster-cmyk.jpg?1668094757",
@@ -438,8 +438,8 @@ window.PROJECTS = [
    "games",
    "2d"
   ],
-  "cover": "assets/aistudio/iconwd_0ed385c5.png",
-  "banner": "assets/aistudio/wdport_4d774b71.jpg",
+  "cover": "assets/aistudio/iconwd_0ed385c5.webp",
+  "banner": "assets/aistudio/wdport_4d774b71.webp",
   "images": [
    "https://cdnb.artstation.com/p/assets/images/images/062/689/229/large/edgar-payan-mesalles-iconhd.jpg?1683725815",
    "https://cdna.artstation.com/p/assets/images/images/075/819/320/original/edgar-payan-mesalles-isabel-win.gif?1715529672",
@@ -491,7 +491,7 @@ window.PROJECTS = [
   "hidden": true,
   "studio": "Tellmewow · Party",
   "rating": "4.7",
-  "banner": "assets/aistudio/2playerport_d61ea93e.png"
+  "banner": "assets/aistudio/2playerport_d61ea93e.webp"
  },
  {
   "id": "w8BgBw",
@@ -533,7 +533,7 @@ window.PROJECTS = [
    "games",
    "2d"
   ],
-  "cover": "assets/aistudio/wsico_2a60f4ab.png",
+  "cover": "assets/aistudio/wsico_2a60f4ab.webp",
   "images": [
    "https://cdnb.artstation.com/p/assets/images/images/081/116/697/large/edgar-payan-mesalles-1.jpg?1729436823",
    "https://cdnb.artstation.com/p/assets/images/images/081/116/699/large/edgar-payan-mesalles-2.jpg?1729436830",
@@ -548,7 +548,7 @@ window.PROJECTS = [
   "hidden": true,
   "studio": "Tellmewow · Puzzles",
   "rating": "4.5",
-  "banner": "assets/aistudio/wsport_87c76ca5.jpg"
+  "banner": "assets/aistudio/wsport_87c76ca5.webp"
  },
  {
   "id": "EaYrNK",
