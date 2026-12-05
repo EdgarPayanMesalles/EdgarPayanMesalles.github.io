@@ -1,5 +1,174 @@
 // Projects pulled from Edgar's ArtStation. Edit freely: order = order on the page.
+// Set "hidden": true to hide a project from the Portfolio grid without deleting it.
 window.PROJECTS = [
+ {
+  "id": "match-heroes",
+  "title": "Match Heroes",
+  "tag": "Mobile game · Character art",
+  "cats": [
+   "2d"
+  ],
+  "cover": "assets/aistudio/web2_0d25dc98.png",
+  "images": [
+   "assets/aistudio/web2_0d25dc98.png"
+  ],
+  "desc": "Character art for Match Heroes.",
+  "url": "https://www.artstation.com/edgarpayanmesalles"
+ },
+ {
+  "id": "twd-aftermath-3d",
+  "title": "TWD: Aftermath 3D",
+  "tag": "3D character · Game art",
+  "cats": [
+   "3d"
+  ],
+  "cover": "assets/aistudio/web1_46375625.png",
+  "images": [
+   "assets/aistudio/web1_46375625.png"
+  ],
+  "desc": "3D character work for The Walking Dead: Aftermath.",
+  "url": "https://www.artstation.com/edgarpayanmesalles"
+ },
+ {
+  "id": "rowlett",
+  "title": "Rowlett",
+  "tag": "Illustration · Fan art",
+  "cats": [
+   "2d"
+  ],
+  "cover": "assets/aistudio/web3_7adc5f51.png",
+  "images": [
+   "assets/aistudio/web3_7adc5f51.png"
+  ],
+  "desc": "Rowlett illustration.",
+  "url": "https://www.artstation.com/edgarpayanmesalles"
+ },
+ {
+  "id": "deal-or-no-deal-portfolio",
+  "title": "Deal or No Deal",
+  "tag": "Mobile game · Character art",
+  "cats": [
+   "2d"
+  ],
+  "cover": "assets/aistudio/web4_fca6d7d0.png",
+  "images": [
+   "assets/aistudio/web4_fca6d7d0.png"
+  ],
+  "desc": "Character art for Deal or No Deal GO!",
+  "url": "https://www.artstation.com/artwork/988gzo"
+ },
+ {
+  "id": "party-ludo-portfolio",
+  "title": "Party Ludo",
+  "tag": "Mobile game · Key art",
+  "cats": [
+   "2d"
+  ],
+  "cover": "assets/aistudio/web5_63857c44.jpg",
+  "images": [
+   "assets/aistudio/web5_63857c44.jpg"
+  ],
+  "desc": "Key art for Party Ludo.",
+  "url": "https://www.artstation.com/artwork/6NmOyW"
+ },
+ {
+  "id": "napoleonic-portfolio",
+  "title": "Napoleonic",
+  "tag": "Illustration",
+  "cats": [
+   "2d"
+  ],
+  "cover": "assets/aistudio/web6_95eb1e54.png",
+  "images": [
+   "assets/aistudio/web6_95eb1e54.png"
+  ],
+  "desc": "Napoleonic illustration.",
+  "url": "https://www.artstation.com/artwork/mDZk2d"
+ },
+ {
+  "id": "bonecrow-portfolio",
+  "title": "Bonecrow",
+  "tag": "3D prop · Stylized weapon",
+  "cats": [
+   "3d"
+  ],
+  "cover": "assets/aistudio/web7_b694be90.png",
+  "images": [
+   "assets/aistudio/web7_b694be90.png"
+  ],
+  "desc": "Bonecrow stylized 3D weapon.",
+  "url": "https://www.artstation.com/edgarpayanmesalles"
+ },
+ {
+  "id": "characters-portfolio",
+  "title": "Characters",
+  "tag": "Character design · 2D",
+  "cats": [
+   "2d"
+  ],
+  "cover": "assets/aistudio/web8_e5dcb0cd.png",
+  "images": [
+   "assets/aistudio/web8_e5dcb0cd.png"
+  ],
+  "desc": "Character illustration.",
+  "url": "https://www.artstation.com/edgarpayanmesalles"
+ },
+ {
+  "id": "party-games-portfolio",
+  "title": "Party Games",
+  "tag": "Mobile game · 3D & art",
+  "cats": [
+   "3d"
+  ],
+  "cover": "assets/aistudio/web9_1bf67274.png",
+  "images": [
+   "assets/aistudio/web9_1bf67274.png"
+  ],
+  "desc": "Environment art for Party Games.",
+  "url": "https://www.artstation.com/artwork/xYOD9O"
+ },
+ {
+  "id": "angry-birds-merge-portfolio",
+  "title": "Angry Birds Merge",
+  "tag": "Mobile game · Character expressions",
+  "cats": [
+   "2d"
+  ],
+  "cover": "assets/aistudio/web10_320ca32a.jpg",
+  "images": [
+   "assets/aistudio/web10_320ca32a.jpg"
+  ],
+  "desc": "2D character expressions for Angry Birds Merge proposal.",
+  "url": "https://www.artstation.com/edgarpayanmesalles"
+ },
+ {
+  "id": "knight-portfolio",
+  "title": "Knight",
+  "tag": "Illustration · Character design",
+  "cats": [
+   "2d"
+  ],
+  "cover": "assets/aistudio/web11_9547a30a.png",
+  "images": [
+   "assets/aistudio/web11_9547a30a.png"
+  ],
+  "desc": "Knight illustration.",
+  "url": "https://www.artstation.com/artwork/yb9by5"
+ },
+ {
+  "id": "rock-and-bones-portfolio",
+  "title": "Rock&Bones",
+  "tag": "Illustration · Character design",
+  "cats": [
+   "2d"
+  ],
+  "cover": "assets/aistudio/web12_ae7cb91a.png",
+  "images": [
+   "assets/aistudio/web12_ae7cb91a.png"
+  ],
+  "desc": "Rock&Bones character illustration.",
+  "url": "https://www.artstation.com/edgarpayanmesalles"
+ },
  {
   "id": "988gzo",
   "title": "Deal or No Deal GO!",
@@ -26,7 +195,8 @@ window.PROJECTS = [
    "https://cdna.artstation.com/p/assets/images/images/083/672/916/large/edgar-payan-mesalles-scene2.jpg?1736508411"
   ],
   "desc": "In this project, I worked with the Deal or No Deal brand to create a video game based on the TV show. We developed a version with more casual and GO! mechanics to make it work better on mobile devices. I was the lead responsible for the artistic aspects of the game.\n\nYou can find the game on the App Store and Play Store.",
-  "url": "https://www.artstation.com/artwork/988gzo"
+  "url": "https://www.artstation.com/artwork/988gzo",
+  "hidden": true
  },
  {
   "id": "6NmOyW",
@@ -55,7 +225,8 @@ window.PROJECTS = [
    "https://cdna.artstation.com/p/assets/images/images/077/925/412/original/edgar-payan-mesalles-takevid-ezgif-com-video-to-gif-converter.gif?1720709367"
   ],
   "desc": "Party Ludo is a casual game developed by TellmeWow, part of my successful IP Party Games. It's a Ludo-style game: a big board where you throw dice and race to win the crown at the end.\n\nI was the main designer and artist on the project (game design, UI design, UX, 2D design, character design, animations and FX).",
-  "url": "https://www.artstation.com/artwork/6NmOyW"
+  "url": "https://www.artstation.com/artwork/6NmOyW",
+  "hidden": true
  },
  {
   "id": "PeKWDZ",
@@ -98,7 +269,8 @@ window.PROJECTS = [
    "https://cdnb.artstation.com/p/assets/images/images/055/946/775/large/edgar-payan-mesalles-twitterpartyhalloween.jpg?1668094640"
   ],
   "desc": "Party Games (Super Monster Party) is a casual game developed by TellmeWow. Play with up to 4 friends or bots on a big board, with a fun mini game every time a player moves.\n\nI was the main designer and artist on the project (game design, UI design, UX, 2D design, 3D modeling, character design, animations and FX).\n\nParty Games won the Best Basque Game Award 2022 at the BIG conference (Fun & Serious Games Festival).",
-  "url": "https://www.artstation.com/artwork/PeKWDZ"
+  "url": "https://www.artstation.com/artwork/PeKWDZ",
+  "hidden": true
  },
  {
   "id": "xYOD9O",
@@ -163,7 +335,8 @@ window.PROJECTS = [
    "https://cdnb.artstation.com/p/assets/images/images/047/156/351/large/edgar-payan-mesalles-logopartyesp.jpg?1646899796"
   ],
   "desc": "Party Games (Super Monster Party) is a casual game for kids developed by TellmeWow. Play with up to 4 friends or bots on a big board, Mario Party style, with a fun mini game every time a player moves.\n\nI was the main designer and artist on the project (game design, UI design, UX, 2D design, 3D modeling, character design, animations and FX).",
-  "url": "https://www.artstation.com/artwork/xYOD9O"
+  "url": "https://www.artstation.com/artwork/xYOD9O",
+  "hidden": true
  },
  {
   "id": "vDgYVA",
@@ -189,7 +362,8 @@ window.PROJECTS = [
    "https://cdnb.artstation.com/p/assets/images/images/077/951/275/large/edgar-payan-mesalles-icon2.jpg?1720777864"
   ],
   "desc": "My first 3D animation and one of my first times using Blender. I'm pretty happy with the outcome.\n\nThe video is from one of my games at TellmeWow.",
-  "url": "https://www.artstation.com/artwork/vDgYVA"
+  "url": "https://www.artstation.com/artwork/vDgYVA",
+  "hidden": true
  },
  {
   "id": "ob9lqO",
@@ -224,7 +398,8 @@ window.PROJECTS = [
    "https://cdna.artstation.com/p/assets/images/images/073/282/752/large/edgar-payan-mesalles-riskgamescreen.jpg?1709298460"
   ],
   "desc": "Character designs, animations and art for the mobile game World Domination.",
-  "url": "https://www.artstation.com/artwork/ob9lqO"
+  "url": "https://www.artstation.com/artwork/ob9lqO",
+  "hidden": true
  },
  {
   "id": "nE9Dmo",
@@ -247,7 +422,8 @@ window.PROJECTS = [
    "https://cdnb.artstation.com/p/assets/images/images/054/396/681/large/edgar-payan-mesalles-todos.jpg?1664442567"
   ],
   "desc": "Tiny Friends Dinosaurs is a mobile game for kids, and the project was my own idea: as a kid I loved dinosaurs, and here it is! I made all the scenes, dinosaurs, animations, effects, screens and UI.\n\nNow I can say that I worked drawing dinosaurs... my inner child is really happy about it.",
-  "url": "https://www.artstation.com/artwork/nE9Dmo"
+  "url": "https://www.artstation.com/artwork/nE9Dmo",
+  "hidden": true
  },
  {
   "id": "w8BgBw",
@@ -278,7 +454,8 @@ window.PROJECTS = [
    "https://cdnb.artstation.com/p/assets/images/images/018/983/521/large/edgar-payan-mesalles-ring.jpg?1561501754"
   ],
   "desc": "Open world map created in Unreal Engine 4 to explore the art pipeline of a sci-fi game. Everything except the character is mine: 3D models, materials, particle systems, shaders, lighting, post-processing and landscape.",
-  "url": "https://www.artstation.com/artwork/w8BgBw"
+  "url": "https://www.artstation.com/artwork/w8BgBw",
+  "hidden": true
  },
  {
   "id": "wrrwBw",
@@ -298,7 +475,8 @@ window.PROJECTS = [
    "https://cdna.artstation.com/p/assets/images/images/081/776/754/large/edgar-payan-mesalles-aaaaaa.jpg?1731195194"
   ],
   "desc": "UI and art remake for a collection of 2 player mobile games.",
-  "url": "https://www.artstation.com/artwork/wrrwBw"
+  "url": "https://www.artstation.com/artwork/wrrwBw",
+  "hidden": true
  },
  {
   "id": "eRRreZ",
@@ -319,7 +497,8 @@ window.PROJECTS = [
    "https://cdnb.artstation.com/p/assets/images/images/081/118/355/large/edgar-payan-mesalles-destacada-11-2023.jpg?1729441121"
   ],
   "desc": "Wordsearch is a casual game for mobile devices. I designed the game's UI. The backgrounds were generated using AI to speed up the process, while everything else was created in Photoshop and Illustrator.",
-  "url": "https://www.artstation.com/artwork/eRRreZ"
+  "url": "https://www.artstation.com/artwork/eRRreZ",
+  "hidden": true
  },
  {
   "id": "EaYrNK",
@@ -350,7 +529,8 @@ window.PROJECTS = [
    "https://cdna.artstation.com/p/assets/images/images/045/310/224/large/edgar-payan-mesalles-facebook2pta.jpg?1642435278"
   ],
   "desc": "2 Player Tiny Adventure is a casual game for kids developed by Edujoy Educational Games, with 1 vs 1 matches against a friend on the same device.\n\nI was the main designer and artist on the project (game design, UI design, UX, 2D design, character design, animations and FX).",
-  "url": "https://www.artstation.com/artwork/EaYrNK"
+  "url": "https://www.artstation.com/artwork/EaYrNK",
+  "hidden": true
  },
  {
   "id": "0n1AYY",
@@ -377,7 +557,8 @@ window.PROJECTS = [
    "https://cdna.artstation.com/p/assets/images/images/042/746/862/large/edgar-payan-mesalles-facebookmhs.jpg?1635337558"
   ],
   "desc": "My Hair Salon is a casual game for kids developed by Edujoy Educational Games.\n\nI was the main designer and artist on the project (game design, UI design, UX, 2D design, character design, animations and FX).",
-  "url": "https://www.artstation.com/artwork/0n1AYY"
+  "url": "https://www.artstation.com/artwork/0n1AYY",
+  "hidden": true
  },
  {
   "id": "VgQkx5",
@@ -436,7 +617,8 @@ window.PROJECTS = [
    "https://cdna.artstation.com/p/assets/images/images/034/766/860/large/edgar-payan-mesalles-iconobrainv2.jpg?1613156204"
   ],
   "desc": "An educational mobile game made at Edujoy. I did all the game designs, characters, effects and animations.",
-  "url": "https://www.artstation.com/artwork/VgQkx5"
+  "url": "https://www.artstation.com/artwork/VgQkx5",
+  "hidden": true
  },
  {
   "id": "mDGk49",
@@ -470,7 +652,8 @@ window.PROJECTS = [
    "https://cdna.artstation.com/p/assets/images/images/045/310/458/large/edgar-payan-mesalles-img-destacada.jpg?1642435582"
   ],
   "desc": "Jake and the Cake Factory is a casual game by Edujoy Educational Games where you bake all kinds of cakes by building a factory full of machines.\n\nWe were 2 main designers and artists on this project.",
-  "url": "https://www.artstation.com/artwork/mDGk49"
+  "url": "https://www.artstation.com/artwork/mDGk49",
+  "hidden": true
  },
  {
   "id": "8lL51E",
@@ -508,7 +691,8 @@ window.PROJECTS = [
    "https://cdna.artstation.com/p/assets/images/images/022/619/192/large/edgar-payan-mesalles-8.jpg?1576091551"
   ],
   "desc": "Casual 2D mobile game where I did all the art together with another artist at The Breach Studios.",
-  "url": "https://www.artstation.com/artwork/8lL51E"
+  "url": "https://www.artstation.com/artwork/8lL51E",
+  "hidden": true
  },
  {
   "id": "1nOb8G",
@@ -526,7 +710,8 @@ window.PROJECTS = [
    "https://cdnb.artstation.com/p/assets/images/images/022/589/709/large/edgar-payan-mesalles-alternativestadium.jpg?1575996898"
   ],
   "desc": "Art from the mobile game Merge Soccer League. I was one of the two main artists, and the sport city and stadium were among the features I worked on most.",
-  "url": "https://www.artstation.com/artwork/1nOb8G"
+  "url": "https://www.artstation.com/artwork/1nOb8G",
+  "hidden": true
  },
  {
   "id": "58wRrg",
@@ -561,7 +746,8 @@ window.PROJECTS = [
    "https://cdnb.artstation.com/p/assets/images/images/022/674/177/large/edgar-payan-mesalles-trainingfield.jpg?1576269634"
   ],
   "desc": "Visual proposals for different football teams and leagues for Merge Soccer League, a casual mobile football game. These players and teams are not used in the actual game; players and trademarks belong to their respective owners.",
-  "url": "https://www.artstation.com/artwork/58wRrg"
+  "url": "https://www.artstation.com/artwork/58wRrg",
+  "hidden": true
  },
  {
   "id": "zAL514",
@@ -585,7 +771,8 @@ window.PROJECTS = [
    "https://cdna.artstation.com/p/assets/images/images/023/167/340/large/edgar-payan-mesalles-angrybirdsmergemockuparena3.jpg?1578334256"
   ],
   "desc": "Images from a game proposal to Rovio made at The Breach Studios, for a new casual Angry Birds game. It didn't go ahead, but I loved drawing the crazy birds. All rights of the Angry Birds franchise belong to Rovio.",
-  "url": "https://www.artstation.com/artwork/zAL514"
+  "url": "https://www.artstation.com/artwork/zAL514",
+  "hidden": true
  },
  {
   "id": "9eGbQo",
@@ -608,7 +795,8 @@ window.PROJECTS = [
    "https://cdna.artstation.com/p/assets/images/images/026/894/292/large/edgar-payan-mesalles-k1.jpg?1590013849"
   ],
   "desc": "The Harvest, made while I worked at The Breach Studios (Barcelona). My job was modeling props for some of the game's characters, in this case Kira's gun: low poly and high poly, supporting the main 3D character artist. Character and gun designed by Guillem Serret. The textures shown here are mine; in-game textures differ.",
-  "url": "https://www.artstation.com/artwork/9eGbQo"
+  "url": "https://www.artstation.com/artwork/9eGbQo",
+  "hidden": true
  },
  {
   "id": "0XNqrK",
@@ -632,7 +820,8 @@ window.PROJECTS = [
    "https://cdnb.artstation.com/p/assets/images/images/028/537/443/large/edgar-payan-mesalles-6.jpg?1594754652"
   ],
   "desc": "The Harvest, made while I worked at The Breach Studios (Barcelona). My job was modeling props for some of the game's characters, in this case Duke's rocket launcher: low poly and high poly, supporting the main 3D character artist. Character and weapon designed by Guillem Serret. The textures shown here are mine; in-game textures differ.",
-  "url": "https://www.artstation.com/artwork/0XNqrK"
+  "url": "https://www.artstation.com/artwork/0XNqrK",
+  "hidden": true
  },
  {
   "id": "2884Gv",
@@ -653,7 +842,8 @@ window.PROJECTS = [
    "https://cdna.artstation.com/p/assets/images/images/028/265/796/large/edgar-payan-mesalles-char3.jpg?1593974845"
   ],
   "desc": "Enemy for a VR game project. Low poly baked from a high poly model in Marmoset Toolbag 3, then rigged and animated in 3ds Max.\n\nThe concept: an enemy that can fly or float, cast magic, fight in melee with its giant wing blades and disassemble when defeated.",
-  "url": "https://www.artstation.com/artwork/2884Gv"
+  "url": "https://www.artstation.com/artwork/2884Gv",
+  "hidden": true
  },
  {
   "id": "1ndDoe",
@@ -672,7 +862,8 @@ window.PROJECTS = [
    "https://cdna.artstation.com/p/assets/images/images/027/261/916/large/edgar-payan-mesalles-char3v2-6.jpg?1591037552"
   ],
   "desc": "Creature concept for a fantasy game project, trying a more \"RPG 2D mobile game\" art style. It later became a 3D model (Soul Keeper 3D).",
-  "url": "https://www.artstation.com/artwork/1ndDoe"
+  "url": "https://www.artstation.com/artwork/1ndDoe",
+  "hidden": true
  },
  {
   "id": "JlN12D",
@@ -698,7 +889,8 @@ window.PROJECTS = [
    "https://cdnb.artstation.com/p/assets/images/images/024/603/663/large/edgar-payan-mesalles-6.jpg?1582935784"
   ],
   "desc": "A university project where I took the artist role, creating a dark world full of nightmare monsters influenced by DOOM and Devil Daggers. I made all the game assets, 3D, animations and effects.\n\nThe player must survive endless monster waves, but can't attack: they must push the monsters off the platform. All gameplay screenshots are actual in-game screenshots.",
-  "url": "https://www.artstation.com/artwork/JlN12D"
+  "url": "https://www.artstation.com/artwork/JlN12D",
+  "hidden": true
  },
  {
   "id": "JlBeoz",
@@ -725,7 +917,8 @@ window.PROJECTS = [
    "https://cdnb.artstation.com/p/assets/images/images/019/054/311/large/edgar-payan-mesalles-vinfm12.jpg?1561819916"
   ],
   "desc": "A game developed during my degree about a viking witch who wants to kill an ice dragon. I was in charge of character design, 3D modeling, textures and particle effects.\n\nAwards: Best Videogame 2017 (Tecnogames, Pompeu Fabra) and Best Videogame 2018 (ArqFest, Pompeu Fabra).",
-  "url": "https://www.artstation.com/artwork/JlBeoz"
+  "url": "https://www.artstation.com/artwork/JlBeoz",
+  "hidden": true
  },
  {
   "id": "KaBe64",
@@ -742,7 +935,8 @@ window.PROJECTS = [
    "https://cdna.artstation.com/p/assets/images/images/019/160/648/large/edgar-payan-mesalles-vinfmc3b.jpg?1562266523"
   ],
   "desc": "Character artwork from the development of \"Valhalla is not for me\", a game made in 3 months during my studies in 2017.",
-  "url": "https://www.artstation.com/artwork/KaBe64"
+  "url": "https://www.artstation.com/artwork/KaBe64",
+  "hidden": true
  },
  {
   "id": "6arN8x",
@@ -758,7 +952,8 @@ window.PROJECTS = [
    "https://cdna.artstation.com/p/assets/images/images/024/738/170/large/edgar-payan-mesalles-3.jpg?1583365502"
   ],
   "desc": "Personal work based on a character I created for the game \"Valhalla is not for me\".",
-  "url": "https://www.artstation.com/artwork/6arN8x"
+  "url": "https://www.artstation.com/artwork/6arN8x",
+  "hidden": true
  },
  {
   "id": "EVRQL4",
@@ -781,7 +976,8 @@ window.PROJECTS = [
    "https://cdna.artstation.com/p/assets/images/images/024/545/650/large/edgar-payan-mesalles-screenshot004.jpg?1582756367"
   ],
   "desc": "3D mobile game asset, hand painted to reach a stylized look. 3D model and textures by me; the sword design is not mine.",
-  "url": "https://www.artstation.com/artwork/EVRQL4"
+  "url": "https://www.artstation.com/artwork/EVRQL4",
+  "hidden": true
  },
  {
   "id": "1nvbrq",
@@ -800,7 +996,8 @@ window.PROJECTS = [
    "https://cdna.artstation.com/p/assets/images/images/023/164/534/large/edgar-payan-mesalles-screenshotall.jpg?1578327883"
   ],
   "desc": "Personal Warhammer 40K Tau pulse rifle fan art, applying the hard surface skills I gained at The Breach Studios: low poly in 3ds Max, high poly in ZBrush, retopology in TopoGun, then baked and textured.",
-  "url": "https://www.artstation.com/artwork/1nvbrq"
+  "url": "https://www.artstation.com/artwork/1nvbrq",
+  "hidden": true
  },
  {
   "id": "w6P595",
@@ -825,7 +1022,8 @@ window.PROJECTS = [
    "https://cdna.artstation.com/p/assets/images/images/031/022/974/large/edgar-payan-mesalles-guitar.jpg?1602353297"
   ],
   "desc": "Rock & Bones was a game cancelled during development. I collaborated doing some of its character designs.",
-  "url": "https://www.artstation.com/artwork/w6P595"
+  "url": "https://www.artstation.com/artwork/w6P595",
+  "hidden": true
  },
  {
   "id": "4b5RZn",
@@ -842,7 +1040,8 @@ window.PROJECTS = [
    "https://cdna.artstation.com/p/assets/images/images/031/024/044/large/edgar-payan-mesalles-benoveren-snownotemperature.jpg?1602355759"
   ],
   "desc": "Mockup made at The Breach Studios, where I created the visual side of a management game prototype.",
-  "url": "https://www.artstation.com/artwork/4b5RZn"
+  "url": "https://www.artstation.com/artwork/4b5RZn",
+  "hidden": true
  },
  {
   "id": "earb4D",
@@ -862,7 +1061,8 @@ window.PROJECTS = [
    "https://cdna.artstation.com/p/assets/images/images/036/666/648/large/edgar-payan-mesalles-forfun1.jpg?1618299838"
   ],
   "desc": "A selection of character designs from 2020 and 2021.",
-  "url": "https://www.artstation.com/artwork/earb4D"
+  "url": "https://www.artstation.com/artwork/earb4D",
+  "hidden": true
  },
  {
   "id": "yb9by5",
@@ -877,7 +1077,8 @@ window.PROJECTS = [
    "https://cdnb.artstation.com/p/assets/images/images/027/043/983/large/edgar-payan-mesalles-char2-2.jpg?1590434248"
   ],
   "desc": "A WWI knight, inspired by Saint George, who defeated a dragon from whose blood grew roses. Trying a new 2D style.",
-  "url": "https://www.artstation.com/artwork/yb9by5"
+  "url": "https://www.artstation.com/artwork/yb9by5",
+  "hidden": true
  },
  {
   "id": "mDZk2d",
@@ -891,7 +1092,8 @@ window.PROJECTS = [
    "https://cdnb.artstation.com/p/assets/images/images/027/654/025/large/edgar-payan-mesalles-char5.jpg?1592164980"
   ],
   "desc": "Personal work trying a different art style.",
-  "url": "https://www.artstation.com/artwork/mDZk2d"
+  "url": "https://www.artstation.com/artwork/mDZk2d",
+  "hidden": true
  },
  {
   "id": "WK2aVN",
@@ -907,7 +1109,8 @@ window.PROJECTS = [
    "https://cdnb.artstation.com/p/assets/images/images/027/739/799/large/edgar-payan-mesalles-char6v3.jpg?1592410135"
   ],
   "desc": "Illustration and character design trying new Photoshop techniques. A Pokémon fan art.",
-  "url": "https://www.artstation.com/artwork/WK2aVN"
+  "url": "https://www.artstation.com/artwork/WK2aVN",
+  "hidden": true
  },
  {
   "id": "zPJmRd",
@@ -925,6 +1128,7 @@ window.PROJECTS = [
    "https://cdnb.artstation.com/p/assets/images/images/075/818/211/large/edgar-payan-mesalles-edgar-payan-mesalles-sungirldesign.jpg?1715527249"
   ],
   "desc": "Sketches and drawing practice.",
-  "url": "https://www.artstation.com/artwork/zPJmRd"
+  "url": "https://www.artstation.com/artwork/zPJmRd",
+  "hidden": true
  }
 ];

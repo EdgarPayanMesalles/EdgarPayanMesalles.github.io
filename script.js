@@ -101,21 +101,48 @@
   }
 
   /* ---------- Portfolio grid ---------- */
+  const PORTFOLIO_CLICK_ENABLED = false;
+  let currentFilter = 'all';
+  let lastColCount = 0;
+
+  function getColCount() {
+    return window.innerWidth <= 640 ? 2 : 3;
+  }
+
   function renderGrid(filter) {
-    const items = filter === 'all' ? projects.slice() : projects.filter(p => p.cats.includes(filter));
+    currentFilter = filter;
+    const visible = projects.filter(p => !p.hidden);
+    const items = filter === 'all' ? visible : visible.filter(p => p.cats.includes(filter));
+    const colCount = getColCount();
+    lastColCount = colCount;
+
     grid.innerHTML = '';
+    const cols = [];
+    for (let c = 0; c < colCount; c++) {
+      const col = document.createElement('div');
+      col.className = 'grid-col';
+      cols.push(col);
+      grid.appendChild(col);
+    }
+
     items.forEach((p, i) => {
       const card = document.createElement('article');
-      card.className = 'card';
+      card.className = PORTFOLIO_CLICK_ENABLED ? 'card' : 'card is-static';
       card.style.animationDelay = Math.min(i * 40, 600) + 'ms';
-      card.innerHTML = '<img loading="lazy" alt=""><div class="card-info"><h3></h3><span>— view —</span></div>';
+      card.innerHTML = '<img loading="lazy" alt=""><div class="card-info"><h3></h3><span></span></div>';
       card.querySelector('img').src = p.cover;
       card.querySelector('img').alt = p.title;
       card.querySelector('h3').textContent = p.title;
-      clickable(card, items, i);
-      grid.appendChild(card);
+      card.querySelector('span').textContent = '— view —';
+      if (PORTFOLIO_CLICK_ENABLED) clickable(card, items, i);
+      cols[i % colCount].appendChild(card);
     });
   }
+
+  window.addEventListener('resize', () => {
+    if (getColCount() !== lastColCount) renderGrid(currentFilter);
+  });
+
   filters.forEach(btn => btn.addEventListener('click', () => {
     filters.forEach(b => b.classList.remove('is-active'));
     btn.classList.add('is-active');
