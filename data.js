@@ -31,7 +31,7 @@ window.PROJECTS = [
  },
  {
   "id": "rowlett",
-  "title": "Rowlett",
+  "title": "Rowlet",
   "tag": "Illustration · Fan art",
   "cats": [
    "2d"
@@ -40,7 +40,7 @@ window.PROJECTS = [
   "images": [
    "assets/aistudio/web3_7adc5f51.png"
   ],
-  "desc": "Rowlett illustration.",
+  "desc": "Rowlet illustration.",
   "url": "https://www.artstation.com/edgarpayanmesalles"
  },
  {
@@ -558,7 +558,7 @@ window.PROJECTS = [
    "games",
    "2d"
   ],
-  "cover": "https://cdna.artstation.com/p/assets/covers/images/045/335/570/large/edgar-payan-mesalles-edgar-payan-mesalles-icon.jpg?1642490494",
+  "cover": "assets/aistudio/tinyico_a0236377.webp",
   "images": [
    "https://cdnb.artstation.com/p/assets/images/images/045/310/213/large/edgar-payan-mesalles-1-1-google.jpg?1642435267",
    "https://cdnb.artstation.com/p/assets/images/images/045/309/829/large/edgar-payan-mesalles-boy.jpg?1642434646",
@@ -580,7 +580,10 @@ window.PROJECTS = [
   ],
   "desc": "2 Player Tiny Adventure is a casual game for kids developed by Edujoy Educational Games, with 1 vs 1 matches against a friend on the same device.\n\nI was the main designer and artist on the project (game design, UI design, UX, 2D design, character design, animations and FX).",
   "url": "https://www.artstation.com/artwork/EaYrNK",
-  "hidden": true
+  "hidden": true,
+  "studio": "Edujoy · Party",
+  "rating": "4.9",
+  "banner": "assets/aistudio/tinyporta_7898218b.webp"
  },
  {
   "id": "0n1AYY",
@@ -590,7 +593,7 @@ window.PROJECTS = [
    "games",
    "2d"
   ],
-  "cover": "https://cdna.artstation.com/p/assets/covers/images/045/335/550/large/edgar-payan-mesalles-edgar-payan-mesalles-icon3.jpg?1642490445",
+  "cover": "assets/aistudio/hsic_332e2387.webp",
   "images": [
    "https://cdna.artstation.com/p/assets/images/images/042/746/924/large/edgar-payan-mesalles-ipad2.jpg?1635337635",
    "https://cdna.artstation.com/p/assets/images/images/042/746/990/large/edgar-payan-mesalles-selectiondesign14.jpg?1635337747",
@@ -608,7 +611,10 @@ window.PROJECTS = [
   ],
   "desc": "My Hair Salon is a casual game for kids developed by Edujoy Educational Games.\n\nI was the main designer and artist on the project (game design, UI design, UX, 2D design, character design, animations and FX).",
   "url": "https://www.artstation.com/artwork/0n1AYY",
-  "hidden": true
+  "hidden": true,
+  "studio": "Edujoy · Simulator",
+  "rating": "4.8",
+  "banner": "assets/aistudio/edgar-payan-mesalles-facebookmhs_cfc8e593.webp"
  },
  {
   "id": "nE9Dmo",
@@ -632,67 +638,10 @@ window.PROJECTS = [
   ],
   "desc": "Tiny Friends Dinosaurs is a mobile game for kids, and the project was my own idea: as a kid I loved dinosaurs, and here it is! I made all the scenes, dinosaurs, animations, effects, screens and UI.\n\nNow I can say that I worked drawing dinosaurs... my inner child is really happy about it.",
   "url": "https://www.artstation.com/artwork/nE9Dmo",
-  "hidden": true
- },
- {
-  "id": "VgQkx5",
-  "title": "Smart Brain",
-  "tag": "Mobile game · Design & animation",
-  "cats": [
-   "games",
-   "2d"
-  ],
-  "cover": "https://cdna.artstation.com/p/assets/covers/images/045/335/522/large/edgar-payan-mesalles-edgar-payan-mesalles-icon4.jpg?1642490393",
-  "images": [
-   "https://cdnb.artstation.com/p/assets/images/images/034/766/881/large/edgar-payan-mesalles-menudesign12.jpg?1613156265",
-   "https://cdnb.artstation.com/p/assets/images/images/034/766/803/large/edgar-payan-mesalles-challengedesign2.jpg?1613156104",
-   "https://cdna.artstation.com/p/assets/images/images/034/766/806/large/edgar-payan-mesalles-challengedesignpopup2.jpg?1613156109",
-   "https://cdnb.artstation.com/p/assets/images/images/034/766/843/large/edgar-payan-mesalles-tutorialdesign3.jpg?1613156171",
-   "https://cdna.artstation.com/p/assets/images/images/034/766/776/large/edgar-payan-mesalles-4enralla5.jpg?1613156049",
-   "https://cdnb.artstation.com/p/assets/images/images/034/766/865/large/edgar-payan-mesalles-izquierdaderechadesign2.jpg?1613156216",
-   "https://cdna.artstation.com/p/assets/images/images/034/766/782/large/edgar-payan-mesalles-caminopeligrosohd2.jpg?1613156066",
-   "https://cdna.artstation.com/p/assets/images/images/034/766/826/large/edgar-payan-mesalles-colorpalabrasdesign2.jpg?1613156138",
-   "https://cdna.artstation.com/p/assets/images/images/034/766/822/large/edgar-payan-mesalles-propuestaartecolormaster4.jpg?1613156133",
-   "https://cdnb.artstation.com/p/assets/images/images/034/766/913/large/edgar-payan-mesalles-rushhourhd.jpg?1613156321",
-   "https://cdnb.artstation.com/p/assets/images/images/034/766/779/large/edgar-payan-mesalles-bubbledesign2.jpg?1613156058",
-   "https://cdnb.artstation.com/p/assets/images/images/034/766/785/large/edgar-payan-mesalles-carrildesignv2.jpg?1613156073",
-   "https://cdna.artstation.com/p/assets/images/images/034/766/926/large/edgar-payan-mesalles-simondesignhdnormal2.jpg?1613156336",
-   "https://cdna.artstation.com/p/assets/images/images/034/766/898/large/edgar-payan-mesalles-onelinedesignhd2.jpg?1613156293",
-   "https://cdna.artstation.com/p/assets/images/images/034/766/816/large/edgar-payan-mesalles-colorear2.jpg?1613156126",
-   "https://cdna.artstation.com/p/assets/images/images/034/766/830/large/edgar-payan-mesalles-creatividaddesign.jpg?1613156145",
-   "https://cdnb.artstation.com/p/assets/images/images/034/766/851/large/edgar-payan-mesalles-fuegopeligrosodesignv2-2.jpg?1613156183",
-   "https://cdnb.artstation.com/p/assets/images/images/034/766/847/large/edgar-payan-mesalles-fruitninja2.jpg?1613156179",
-   "https://cdnb.artstation.com/p/assets/images/images/034/766/835/large/edgar-payan-mesalles-cuttherope.jpg?1613156153",
-   "https://cdnb.artstation.com/p/assets/images/images/034/766/863/large/edgar-payan-mesalles-intrusodesign.jpg?1613156211",
-   "https://cdnb.artstation.com/p/assets/images/images/034/766/869/large/edgar-payan-mesalles-ladocorrecto4.jpg?1613156231",
-   "https://cdna.artstation.com/p/assets/images/images/034/766/840/large/edgar-payan-mesalles-diferentdesign.jpg?1613156160",
-   "https://cdna.artstation.com/p/assets/images/images/034/766/870/large/edgar-payan-mesalles-match3design.jpg?1613156235",
-   "https://cdnb.artstation.com/p/assets/images/images/034/766/867/large/edgar-payan-mesalles-laberintodesign3.jpg?1613156221",
-   "https://cdnb.artstation.com/p/assets/images/images/034/766/879/large/edgar-payan-mesalles-memorydesign.jpg?1613156260",
-   "https://cdna.artstation.com/p/assets/images/images/034/766/796/large/edgar-payan-mesalles-categoryselectiondesign4.jpg?1613156095",
-   "https://cdna.artstation.com/p/assets/images/images/034/766/902/large/edgar-payan-mesalles-patroncoloresdesign.jpg?1613156299",
-   "https://cdnb.artstation.com/p/assets/images/images/034/766/891/large/edgar-payan-mesalles-newonelinedesign.jpg?1613156285",
-   "https://cdnb.artstation.com/p/assets/images/images/034/766/875/large/edgar-payan-mesalles-mazepaintdesign2.jpg?1613156253",
-   "https://cdnb.artstation.com/p/assets/images/images/034/766/909/large/edgar-payan-mesalles-puzzlebloquesdesign.jpg?1613156309",
-   "https://cdnb.artstation.com/p/assets/images/images/034/766/907/large/edgar-payan-mesalles-profesionsdesign2.jpg?1613156303",
-   "https://cdnb.artstation.com/p/assets/images/images/034/766/919/large/edgar-payan-mesalles-simetriadesignv4.jpg?1613156329",
-   "https://cdnb.artstation.com/p/assets/images/images/034/766/935/large/edgar-payan-mesalles-sumasdesign.jpg?1613156358",
-   "https://cdnb.artstation.com/p/assets/images/images/034/766/929/large/edgar-payan-mesalles-sopadesign2.jpg?1613156341",
-   "https://cdna.artstation.com/p/assets/images/images/034/766/938/large/edgar-payan-mesalles-torreshanoi.jpg?1613156362",
-   "https://cdna.artstation.com/p/assets/images/images/034/766/960/large/edgar-payan-mesalles-whacamoledesign.jpg?1613156406",
-   "https://cdna.artstation.com/p/assets/images/images/034/766/888/large/edgar-payan-mesalles-musical2design.jpg?1613156281",
-   "https://cdna.artstation.com/p/assets/images/images/034/766/910/large/edgar-payan-mesalles-ratedesign.jpg?1613156313",
-   "https://cdnb.artstation.com/p/assets/images/images/034/766/943/large/edgar-payan-mesalles-defeatchallengedesign.jpg?1613156370",
-   "https://cdnb.artstation.com/p/assets/images/images/034/766/947/large/edgar-payan-mesalles-lastvictorychallengedesign3.jpg?1613156377",
-   "https://cdnb.artstation.com/p/assets/images/images/034/766/949/large/edgar-payan-mesalles-victorychallengedesign.jpg?1613156382",
-   "https://cdnb.artstation.com/p/assets/images/images/034/766/957/large/edgar-payan-mesalles-victoryscreendesign2.jpg?1613156400",
-   "https://cdnb.artstation.com/p/assets/images/images/034/766/933/large/edgar-payan-mesalles-statsdesign3-3.jpg?1613156353",
-   "https://cdna.artstation.com/p/assets/images/images/034/766/954/large/edgar-payan-mesalles-brianstrudy.jpg?1613156394",
-   "https://cdna.artstation.com/p/assets/images/images/034/766/860/large/edgar-payan-mesalles-iconobrainv2.jpg?1613156204"
-  ],
-  "desc": "An educational mobile game made at Edujoy. I did all the game designs, characters, effects and animations.",
-  "url": "https://www.artstation.com/artwork/VgQkx5",
-  "hidden": true
+  "hidden": true,
+  "studio": "Edujoy · Simulator",
+  "rating": "4.7",
+  "banner": "assets/aistudio/tinyport_503cccba.webp"
  },
  {
   "id": "mDGk49",
@@ -727,7 +676,100 @@ window.PROJECTS = [
   ],
   "desc": "Jake and the Cake Factory is a casual game by Edujoy Educational Games where you bake all kinds of cakes by building a factory full of machines.\n\nWe were 2 main designers and artists on this project.",
   "url": "https://www.artstation.com/artwork/mDGk49",
-  "hidden": true
+  "hidden": true,
+  "studio": "Edujoy · Management",
+  "rating": "4.6",
+  "banner": "assets/aistudio/jakeport_03575590.webp"
+ },
+ {
+  "id": "VgQkx5",
+  "title": "Smart Brain",
+  "tag": "Mobile game · Design & animation",
+  "cats": [
+   "games",
+   "2d"
+  ],
+  "cover": "assets/aistudio/sbico_9d2f0d65.webp",
+  "images": [
+   "https://cdnb.artstation.com/p/assets/images/images/034/766/881/large/edgar-payan-mesalles-menudesign12.jpg?1613156265",
+   "https://cdnb.artstation.com/p/assets/images/images/034/766/803/large/edgar-payan-mesalles-challengedesign2.jpg?1613156104",
+   "https://cdna.artstation.com/p/assets/images/images/034/766/806/large/edgar-payan-mesalles-challengedesignpopup2.jpg?1613156109",
+   "https://cdnb.artstation.com/p/assets/images/images/034/766/843/large/edgar-payan-mesalles-tutorialdesign3.jpg?1613156171",
+   "https://cdna.artstation.com/p/assets/images/images/034/766/776/large/edgar-payan-mesalles-4enralla5.jpg?1613156049",
+   "https://cdnb.artstation.com/p/assets/images/images/034/766/865/large/edgar-payan-mesalles-izquierdaderechadesign2.jpg?1613156216",
+   "https://cdna.artstation.com/p/assets/images/images/034/766/782/large/edgar-payan-mesalles-caminopeligrosohd2.jpg?1613156066",
+   "https://cdna.artstation.com/p/assets/images/images/034/766/826/large/edgar-payan-mesalles-colorpalabrasdesign2.jpg?1613156138",
+   "https://cdna.artstation.com/p/assets/images/images/034/766/822/large/edgar-payan-mesalles-propuestaartecolormaster4.jpg?1613156133",
+   "https://cdnb.artstation.com/p/assets/images/images/034/766/913/large/edgar-payan-mesalles-rushhourhd.jpg?1613156321",
+   "https://cdnb.artstation.com/p/assets/images/images/034/766/779/large/edgar-payan-mesalles-bubbledesign2.jpg?1613156058",
+   "https://cdnb.artstation.com/p/assets/images/images/034/766/785/large/edgar-payan-mesalles-carrildesignv2.jpg?1613156073",
+   "https://cdnb.artstation.com/p/assets/images/images/034/766/926/large/edgar-payan-mesalles-simondesignhdnormal2.jpg?1613156336",
+   "https://cdna.artstation.com/p/assets/images/images/034/766/898/large/edgar-payan-mesalles-onelinedesignhd2.jpg?1613156293",
+   "https://cdna.artstation.com/p/assets/images/images/034/766/816/large/edgar-payan-mesalles-colorear2.jpg?1613156126",
+   "https://cdna.artstation.com/p/assets/images/images/034/766/830/large/edgar-payan-mesalles-creatividaddesign.jpg?1613156145",
+   "https://cdnb.artstation.com/p/assets/images/images/034/766/851/large/edgar-payan-mesalles-fuegopeligrosodesignv2-2.jpg?1613156183",
+   "https://cdnb.artstation.com/p/assets/images/images/034/766/847/large/edgar-payan-mesalles-fruitninja2.jpg?1613156179",
+   "https://cdnb.artstation.com/p/assets/images/images/034/766/835/large/edgar-payan-mesalles-cuttherope.jpg?1613156153",
+   "https://cdnb.artstation.com/p/assets/images/images/034/766/863/large/edgar-payan-mesalles-intrusodesign.jpg?1613156211",
+   "https://cdnb.artstation.com/p/assets/images/images/034/766/869/large/edgar-payan-mesalles-ladocorrecto4.jpg?1613156231",
+   "https://cdnb.artstation.com/p/assets/images/images/034/766/840/large/edgar-payan-mesalles-diferentdesign.jpg?1613156160",
+   "https://cdnb.artstation.com/p/assets/images/images/034/766/870/large/edgar-payan-mesalles-match3design.jpg?1613156235",
+   "https://cdnb.artstation.com/p/assets/images/images/034/766/867/large/edgar-payan-mesalles-laberintodesign3.jpg?1613156221",
+   "https://cdnb.artstation.com/p/assets/images/images/034/766/879/large/edgar-payan-mesalles-memorydesign.jpg?1613156260",
+   "https://cdnb.artstation.com/p/assets/images/images/034/766/796/large/edgar-payan-mesalles-categoryselectiondesign4.jpg?1613156095",
+   "https://cdna.artstation.com/p/assets/images/images/034/766/902/large/edgar-payan-mesalles-patroncoloresdesign.jpg?1613156299",
+   "https://cdnb.artstation.com/p/assets/images/images/034/766/891/large/edgar-payan-mesalles-newonelinedesign.jpg?1613156285",
+   "https://cdnb.artstation.com/p/assets/images/images/034/766/875/large/edgar-payan-mesalles-mazepaintdesign2.jpg?1613156253",
+   "https://cdnb.artstation.com/p/assets/images/images/034/766/909/large/edgar-payan-mesalles-puzzlebloquesdesign.jpg?1613156309",
+   "https://cdnb.artstation.com/p/assets/images/images/034/766/907/large/edgar-payan-mesalles-profesionsdesign2.jpg?1613156303",
+   "https://cdnb.artstation.com/p/assets/images/images/034/766/919/large/edgar-payan-mesalles-simetriadesignv4.jpg?1613156329",
+   "https://cdnb.artstation.com/p/assets/images/images/034/766/935/large/edgar-payan-mesalles-sumasdesign.jpg?1613156358",
+   "https://cdnb.artstation.com/p/assets/images/images/034/766/929/large/edgar-payan-mesalles-sopadesign2.jpg?1613156341",
+   "https://cdna.artstation.com/p/assets/images/images/034/766/938/large/edgar-payan-mesalles-torreshanoi.jpg?1613156362",
+   "https://cdna.artstation.com/p/assets/images/images/034/766/960/large/edgar-payan-mesalles-whacamoledesign.jpg?1613156406",
+   "https://cdnb.artstation.com/p/assets/images/images/034/766/888/large/edgar-payan-mesalles-musical2design.jpg?1613156281",
+   "https://cdna.artstation.com/p/assets/images/images/034/766/910/large/edgar-payan-mesalles-ratedesign.jpg?1613156313",
+   "https://cdnb.artstation.com/p/assets/images/images/034/766/943/large/edgar-payan-mesalles-defeatchallengedesign.jpg?1613156370",
+   "https://cdnb.artstation.com/p/assets/images/images/034/766/947/large/edgar-payan-mesalles-lastvictorychallengedesign3.jpg?1613156377",
+   "https://cdnb.artstation.com/p/assets/images/images/034/766/949/large/edgar-payan-mesalles-victorychallengedesign.jpg?1613156382",
+   "https://cdnb.artstation.com/p/assets/images/images/034/766/957/large/edgar-payan-mesalles-victoryscreendesign2.jpg?1613156400",
+   "https://cdnb.artstation.com/p/assets/images/images/034/766/933/large/edgar-payan-mesalles-statsdesign3-3.jpg?1613156353",
+   "https://cdnb.artstation.com/p/assets/images/images/034/766/954/large/edgar-payan-mesalles-brianstrudy.jpg?1613156394",
+   "https://cdna.artstation.com/p/assets/images/images/034/766/860/large/edgar-payan-mesalles-iconobrainv2.jpg?1613156204"
+  ],
+  "desc": "An educational mobile game made at Edujoy. I did all the game designs, characters, effects and animations.",
+  "url": "https://www.artstation.com/artwork/VgQkx5",
+  "hidden": true,
+  "studio": "Edujoy · Minigames",
+  "rating": "4.6",
+  "banner": "assets/aistudio/sbport_bd658d00.webp"
+ },
+ {
+  "id": "9eGbQo",
+  "title": "The Harvest",
+  "tag": "PC game · 3D prop",
+  "cats": [
+   "games",
+   "3d"
+  ],
+  "cover": "assets/aistudio/breachicon_ddbb66d6.webp",
+  "images": [
+   "https://cdnb.artstation.com/p/assets/images/images/026/894/295/large/edgar-payan-mesalles-k3.jpg?1590013908",
+   "https://cdnb.artstation.com/p/assets/images/images/028/385/643/large/edgar-payan-mesalles-1.jpg?1594313848",
+   "https://cdnb.artstation.com/p/assets/images/images/028/385/647/large/edgar-payan-mesalles-2.jpg?1594313852",
+   "https://cdna.artstation.com/p/assets/images/images/028/385/650/large/edgar-payan-mesalles-3.jpg?1594313857",
+   "https://cdna.artstation.com/p/assets/images/images/028/385/653/large/edgar-payan-mesalles-4.jpg?1594313862",
+   "https://cdna.artstation.com/p/assets/images/images/028/385/657/large/edgar-payan-mesalles-5.jpg?1594313866",
+   "https://cdnb.artstation.com/p/assets/images/images/026/894/294/large/edgar-payan-mesalles-k2.jpg?1590013854",
+   "https://cdnb.artstation.com/p/assets/images/images/026/894/299/large/edgar-payan-mesalles-k4.jpg?1590013864",
+   "https://cdna.artstation.com/p/assets/images/images/026/894/292/large/edgar-payan-mesalles-k1.jpg?1590013849"
+  ],
+  "desc": "The Harvest, made while I worked at The Breach Studios (Barcelona). My job was modeling props for some of the game's characters, in this case Kira's gun: low poly and high poly, supporting the main 3D character artist. Character and gun designed by Guillem Serret. The textures shown here are mine; in-game textures differ.",
+  "url": "https://www.artstation.com/artwork/9eGbQo",
+  "hidden": true,
+  "studio": "The Breach Studios · Multiplayer",
+  "rating": "4.9",
+  "banner": "assets/aistudio/brachport_6e490b41.webp"
  },
  {
   "id": "8lL51E",
@@ -737,7 +779,7 @@ window.PROJECTS = [
    "games",
    "2d"
   ],
-  "cover": "https://cdna.artstation.com/p/assets/covers/images/022/619/834/large/edgar-payan-mesalles-icon.jpg?1576093105",
+  "cover": "assets/aistudio/icomerg_a392dff8.webp",
   "images": [
    "https://cdna.artstation.com/p/assets/images/images/022/619/290/large/edgar-payan-mesalles-loading2.jpg?1576091759",
    "https://cdna.artstation.com/p/assets/images/images/022/619/208/large/edgar-payan-mesalles-icon-soccer-1024.jpg?1576091587",
@@ -766,7 +808,10 @@ window.PROJECTS = [
   ],
   "desc": "Casual 2D mobile game where I did all the art together with another artist at The Breach Studios.",
   "url": "https://www.artstation.com/artwork/8lL51E",
-  "hidden": true
+  "hidden": true,
+  "studio": "The Breach Studios · Sport",
+  "rating": "4.7",
+  "banner": "assets/aistudio/port_a3df0fb7.webp"
  },
  {
   "id": "1nOb8G",
@@ -785,7 +830,8 @@ window.PROJECTS = [
   ],
   "desc": "Art from the mobile game Merge Soccer League. I was one of the two main artists, and the sport city and stadium were among the features I worked on most.",
   "url": "https://www.artstation.com/artwork/1nOb8G",
-  "hidden": true
+  "hidden": true,
+  "gamesHidden": true
  },
  {
   "id": "58wRrg",
@@ -821,7 +867,8 @@ window.PROJECTS = [
   ],
   "desc": "Visual proposals for different football teams and leagues for Merge Soccer League, a casual mobile football game. These players and teams are not used in the actual game; players and trademarks belong to their respective owners.",
   "url": "https://www.artstation.com/artwork/58wRrg",
-  "hidden": true
+  "hidden": true,
+  "gamesHidden": true
  },
  {
   "id": "zAL514",
@@ -846,31 +893,8 @@ window.PROJECTS = [
   ],
   "desc": "Images from a game proposal to Rovio made at The Breach Studios, for a new casual Angry Birds game. It didn't go ahead, but I loved drawing the crazy birds. All rights of the Angry Birds franchise belong to Rovio.",
   "url": "https://www.artstation.com/artwork/zAL514",
-  "hidden": true
- },
- {
-  "id": "9eGbQo",
-  "title": "The Harvest — Kira's Gun",
-  "tag": "PC game · 3D prop",
-  "cats": [
-   "games",
-   "3d"
-  ],
-  "cover": "https://cdna.artstation.com/p/assets/covers/images/028/386/728/large/edgar-payan-mesalles-edgar-payan-mesalles-icon.jpg?1594315699",
-  "images": [
-   "https://cdnb.artstation.com/p/assets/images/images/026/894/295/large/edgar-payan-mesalles-k3.jpg?1590013908",
-   "https://cdnb.artstation.com/p/assets/images/images/028/385/643/large/edgar-payan-mesalles-1.jpg?1594313848",
-   "https://cdnb.artstation.com/p/assets/images/images/028/385/647/large/edgar-payan-mesalles-2.jpg?1594313852",
-   "https://cdna.artstation.com/p/assets/images/images/028/385/650/large/edgar-payan-mesalles-3.jpg?1594313857",
-   "https://cdnb.artstation.com/p/assets/images/images/028/385/653/large/edgar-payan-mesalles-4.jpg?1594313862",
-   "https://cdnb.artstation.com/p/assets/images/images/028/385/657/large/edgar-payan-mesalles-5.jpg?1594313866",
-   "https://cdna.artstation.com/p/assets/images/images/026/894/294/large/edgar-payan-mesalles-k2.jpg?1590013854",
-   "https://cdnb.artstation.com/p/assets/images/images/026/894/299/large/edgar-payan-mesalles-k4.jpg?1590013864",
-   "https://cdna.artstation.com/p/assets/images/images/026/894/292/large/edgar-payan-mesalles-k1.jpg?1590013849"
-  ],
-  "desc": "The Harvest, made while I worked at The Breach Studios (Barcelona). My job was modeling props for some of the game's characters, in this case Kira's gun: low poly and high poly, supporting the main 3D character artist. Character and gun designed by Guillem Serret. The textures shown here are mine; in-game textures differ.",
-  "url": "https://www.artstation.com/artwork/9eGbQo",
-  "hidden": true
+  "hidden": true,
+  "gamesHidden": true
  },
  {
   "id": "0XNqrK",
@@ -895,7 +919,8 @@ window.PROJECTS = [
   ],
   "desc": "The Harvest, made while I worked at The Breach Studios (Barcelona). My job was modeling props for some of the game's characters, in this case Duke's rocket launcher: low poly and high poly, supporting the main 3D character artist. Character and weapon designed by Guillem Serret. The textures shown here are mine; in-game textures differ.",
   "url": "https://www.artstation.com/artwork/0XNqrK",
-  "hidden": true
+  "hidden": true,
+  "gamesHidden": true
  },
  {
   "id": "2884Gv",
@@ -964,7 +989,10 @@ window.PROJECTS = [
   ],
   "desc": "A university project where I took the artist role, creating a dark world full of nightmare monsters influenced by DOOM and Devil Daggers. I made all the game assets, 3D, animations and effects.\n\nThe player must survive endless monster waves, but can't attack: they must push the monsters off the platform. All gameplay screenshots are actual in-game screenshots.",
   "url": "https://www.artstation.com/artwork/JlN12D",
-  "hidden": true
+  "hidden": true,
+  "studio": "Action",
+  "rating": "4.8",
+  "banner": "assets/aistudio/portbm_fa08770d.webp"
  },
  {
   "id": "JlBeoz",
@@ -974,7 +1002,7 @@ window.PROJECTS = [
    "games",
    "3d"
   ],
-  "cover": "https://cdnb.artstation.com/p/assets/covers/images/019/054/607/large/edgar-payan-mesalles-icon.jpg?1561821180",
+  "cover": "assets/aistudio/vico_90f7f9ae.webp",
   "images": [
    "https://cdnb.artstation.com/p/assets/images/images/019/053/875/large/edgar-payan-mesalles-vinfm1.jpg?1561820646",
    "https://cdna.artstation.com/p/assets/images/images/019/053/944/large/edgar-payan-mesalles-vinfm2.jpg?1561818530",
@@ -992,7 +1020,10 @@ window.PROJECTS = [
   ],
   "desc": "A game developed during my degree about a viking witch who wants to kill an ice dragon. I was in charge of character design, 3D modeling, textures and particle effects.\n\nAwards: Best Videogame 2017 (Tecnogames, Pompeu Fabra) and Best Videogame 2018 (ArqFest, Pompeu Fabra).",
   "url": "https://www.artstation.com/artwork/JlBeoz",
-  "hidden": true
+  "hidden": true,
+  "studio": "Platforms",
+  "rating": "4.8",
+  "banner": "assets/aistudio/cort_58bf03a9.webp"
  },
  {
   "id": "KaBe64",
@@ -1010,7 +1041,8 @@ window.PROJECTS = [
   ],
   "desc": "Character artwork from the development of \"Valhalla is not for me\", a game made in 3 months during my studies in 2017.",
   "url": "https://www.artstation.com/artwork/KaBe64",
-  "hidden": true
+  "hidden": true,
+  "gamesHidden": true
  },
  {
   "id": "6arN8x",
@@ -1097,7 +1129,8 @@ window.PROJECTS = [
   ],
   "desc": "Rock & Bones was a game cancelled during development. I collaborated doing some of its character designs.",
   "url": "https://www.artstation.com/artwork/w6P595",
-  "hidden": true
+  "hidden": true,
+  "gamesHidden": true
  },
  {
   "id": "4b5RZn",
@@ -1115,7 +1148,8 @@ window.PROJECTS = [
   ],
   "desc": "Mockup made at The Breach Studios, where I created the visual side of a management game prototype.",
   "url": "https://www.artstation.com/artwork/4b5RZn",
-  "hidden": true
+  "hidden": true,
+  "gamesHidden": true
  },
  {
   "id": "earb4D",
