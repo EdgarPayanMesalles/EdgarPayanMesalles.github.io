@@ -196,6 +196,23 @@
     gamesList.appendChild(el);
   });
 
+  /* ---------- Experience tabs (Professional / Education) ---------- */
+  const expTabs = [...document.querySelectorAll('.exp-tab[data-exp-tab]')];
+  const expPanels = [...document.querySelectorAll('.exp-panel[data-exp-panel]')];
+  expTabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      const target = tab.dataset.expTab;
+      expTabs.forEach(t => {
+        const active = t === tab;
+        t.classList.toggle('is-active', active);
+        t.setAttribute('aria-selected', active ? 'true' : 'false');
+      });
+      expPanels.forEach(panel => {
+        panel.hidden = panel.dataset.expPanel !== target;
+      });
+    });
+  });
+
   /* Open a project directly from a shared link like .../#988gzo */
   const hash = location.hash.slice(1);
   const fromHash = projects.findIndex(p => p.id === hash);
