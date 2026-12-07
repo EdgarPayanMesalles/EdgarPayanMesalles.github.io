@@ -13,7 +13,7 @@ window.PROJECTS = [
    "assets/aistudio/web2_0d25dc98.png"
   ],
   "desc": "Character art for Match Heroes.",
-  "url": "https://www.artstation.com/edgarpayanmesalles"
+  "url": "https://www.artstation.com/artwork/kNngQA"
  },
  {
   "id": "twd-aftermath-3d",
@@ -27,7 +27,7 @@ window.PROJECTS = [
    "assets/aistudio/web1_46375625.png"
   ],
   "desc": "3D character work for The Walking Dead: Aftermath.",
-  "url": "https://www.artstation.com/edgarpayanmesalles"
+  "url": "https://www.artstation.com/artwork/V8B19Z"
  },
  {
   "id": "rowlett",
@@ -41,7 +41,7 @@ window.PROJECTS = [
    "assets/aistudio/web3_7adc5f51.png"
   ],
   "desc": "Rowlet illustration.",
-  "url": "https://www.artstation.com/edgarpayanmesalles"
+  "url": "https://www.artstation.com/artwork/zPJmRd"
  },
  {
   "id": "deal-or-no-deal-portfolio",
@@ -97,7 +97,7 @@ window.PROJECTS = [
    "assets/aistudio/web7_b694be90.png"
   ],
   "desc": "Bonecrow stylized 3D weapon.",
-  "url": "https://www.artstation.com/edgarpayanmesalles"
+  "url": "https://www.artstation.com/artwork/EVRQL4"
  },
  {
   "id": "characters-portfolio",
@@ -111,7 +111,7 @@ window.PROJECTS = [
    "assets/aistudio/web8_e5dcb0cd.png"
   ],
   "desc": "Character illustration.",
-  "url": "https://www.artstation.com/edgarpayanmesalles"
+  "url": "https://www.artstation.com/artwork/earb4D"
  },
  {
   "id": "party-games-portfolio",
@@ -125,7 +125,7 @@ window.PROJECTS = [
    "assets/aistudio/web9_1bf67274.png"
   ],
   "desc": "Environment art for Party Games.",
-  "url": "https://www.artstation.com/artwork/xYOD9O"
+  "url": "https://www.artstation.com/artwork/PeKWDZ"
  },
  {
   "id": "angry-birds-merge-portfolio",
@@ -139,7 +139,7 @@ window.PROJECTS = [
    "assets/aistudio/web10_320ca32a.jpg"
   ],
   "desc": "2D character expressions for Angry Birds Merge proposal.",
-  "url": "https://www.artstation.com/edgarpayanmesalles"
+  "url": "https://www.artstation.com/artwork/zAL514"
  },
  {
   "id": "knight-portfolio",
@@ -167,10 +167,10 @@ window.PROJECTS = [
    "assets/aistudio/web12_ae7cb91a.png"
   ],
   "desc": "Rock&Bones character illustration.",
-  "url": "https://www.artstation.com/edgarpayanmesalles"
+  "url": "https://www.artstation.com/artwork/w6P595"
  },
  {
-  "id": "twd-aftermath",
+  "id": "zzzO64",
   "title": "The Walking Dead: Aftermath",
   "tag": "Mobile game · Action",
   "studio": "Swift Games · Action",
@@ -181,14 +181,115 @@ window.PROJECTS = [
   "cover": "assets/aistudio/twdicon_384664bd.webp",
   "banner": "assets/aistudio/lvls2_f625de6e.webp",
   "images": [
-   "assets/aistudio/lvls2_f625de6e.webp"
+   {
+    "type": "video",
+    "src": "https://cdn.artstation.com/p/video_sources/003/600/890/3f09cf666de76aa0e926e49bc9ee0299-unlock.mp4",
+    "poster": "https://cdnb.artstation.com/p/assets/video_clips/images/104/574/735/large/edgar-payan-mesalles-9853a5cc01539c86c1901660b21993f0.jpg?1796373335",
+    "caption": "Unlock a new character Animation (Michonne)"
+   },
+   {
+    "type": "video",
+    "src": "https://cdn.artstation.com/p/video_sources/003/600/892/9a6e9bba855786d291441a4b8f64a323-unlock2.mp4",
+    "poster": "https://cdna.artstation.com/p/assets/video_clips/images/104/574/798/large/edgar-payan-mesalles-993c6d2f90cc11cf628a0354ce7c4103.jpg?1796373636",
+    "caption": "Unlock a new character Animation (Negan)"
+   },
+   {
+    "type": "video",
+    "src": "https://cdn.artstation.com/p/video_sources/003/600/873/5f0edc27a3bff3626d36019e541fbf92-streaklol.mp4",
+    "poster": "https://cdna.artstation.com/p/assets/video_clips/images/104/574/312/large/edgar-payan-mesalles-46976a9adbfef2c1500825ff8fd4fcf7.jpg?1796371807",
+    "caption": "Open gacha survivor animation."
+   },
+   {
+    "type": "video",
+    "src": "https://cdn.artstation.com/p/video_sources/003/600/871/f3eb4fec1d8cf9fde9401eca695324ba-unity-npu1jyjkah.mp4",
+    "poster": "https://cdna.artstation.com/p/assets/video_clips/images/104/574/306/large/edgar-payan-mesalles-864f7d969fc0a00db4ff5860840780b6.jpg?1796371760"
+   },
+   {
+    "type": "video",
+    "src": "https://cdn.artstation.com/p/video_sources/003/600/875/8cb168a8fdf48d8c62ee88ff3f62f026-7tage.mp4",
+    "poster": "https://cdnb.artstation.com/p/assets/video_clips/images/104/574/355/large/edgar-payan-mesalles-f01ebd6b7067b839226dde21aa1c05ec.jpg?1796371990",
+    "caption": "Some popup design and UI animation."
+   },
+   {
+    "type": "video",
+    "src": "https://cdn.artstation.com/p/video_sources/003/600/865/82d153b266fe5ae793844e2314120d4c-streak.mp4",
+    "poster": "https://cdna.artstation.com/p/assets/video_clips/images/104/574/178/large/edgar-payan-mesalles-92465002a6eedabcd3e2ddd6e1281b2b.jpg?1796371158",
+    "caption": "Chests opening animations, VFXs and screen."
+   },
+   {
+    "type": "video",
+    "src": "https://cdn.artstation.com/p/video_sources/003/600/866/61014ca03b5d9ff3503ed9d88e81f1e3-streaklol.mp4",
+    "poster": "https://cdnb.artstation.com/p/assets/video_clips/images/104/574/199/large/edgar-payan-mesalles-265c9f193a2b132b279ba1a6473d7a09.jpg?1796371223"
+   },
+   {
+    "type": "image",
+    "src": "https://cdna.artstation.com/p/assets/images/images/104/575/326/large/edgar-payan-mesalles-chesto.jpg?1796375550",
+    "caption": "Some 3D assets and characters I worked on. Check out my TWD: Aftermath (3D) post for more."
+   },
+   {
+    "type": "image",
+    "src": "https://cdnb.artstation.com/p/assets/images/images/104/575/279/large/edgar-payan-mesalles-lowhigh.jpg?1796375225",
+    "caption": "High poly 3d model (left) baked on the low poly (right)."
+   },
+   "https://cdna.artstation.com/p/assets/images/images/104/573/922/large/edgar-payan-mesalles-showcase-elite-walkers.jpg?1796369918",
+   "https://cdnb.artstation.com/p/assets/images/images/104/573/923/large/edgar-payan-mesalles-showcase-props.jpg?1796369928",
+   {
+    "type": "image",
+    "src": "https://cdna.artstation.com/p/assets/images/images/104/573/936/large/edgar-payan-mesalles-lvls2.jpg?1796370009",
+    "caption": "Some environments I got involved with. Check out my TWD: Aftermath (Environments) post for more."
+   },
+   "https://cdna.artstation.com/p/assets/images/images/104/573/938/large/edgar-payan-mesalles-lvl1.jpg?1796370019",
+   "https://cdna.artstation.com/p/assets/images/images/104/573/940/large/edgar-payan-mesalles-lvl4.jpg?1796370028",
+   {
+    "type": "video",
+    "src": "https://cdn.artstation.com/p/video_sources/003/600/854/8c4a4a6bd50084033cfcfd49b3b9d4b8-95hsb5tfr8iuijg-js1ueq.mp4",
+    "poster": "https://cdnb.artstation.com/p/assets/video_clips/images/104/573/963/large/edgar-payan-mesalles-e90c36b34f3339d05096deeb67da57da.jpg?1796370133",
+    "caption": "Some VFXs I worked on. Check out my TWD: Aftermath (Effects) post for more."
+   },
+   {
+    "type": "video",
+    "src": "https://cdn.artstation.com/p/video_sources/003/600/857/93a7ef9482839a34b66d15a6965d1523-rolgawgoxgh2zteb1gnqeq.mp4",
+    "poster": "https://cdna.artstation.com/p/assets/video_clips/images/104/573/970/large/edgar-payan-mesalles-b1d505881539e502c9e7443c6326ca32.jpg?1796370175"
+   },
+   {
+    "type": "video",
+    "src": "https://cdn.artstation.com/p/video_sources/003/600/859/f351e02ce32288f254a0e7fed7e2e5cf-unity-s71gxfu3vr.mp4",
+    "poster": "https://cdnb.artstation.com/p/assets/video_clips/images/104/573/983/large/edgar-payan-mesalles-29b7645b8c79f20258678d6e92d18f2d.jpg?1796370253"
+   },
+   {
+    "type": "video",
+    "src": "https://cdn.artstation.com/p/video_sources/003/600/983/1e0daaf8feb29929d0423acea75651f9-third.mp4",
+    "poster": "https://cdna.artstation.com/p/assets/video_clips/images/104/576/416/large/edgar-payan-mesalles-b3faa1f37879b096a27106d5dcaf4da0.jpg?1796379056",
+    "caption": "Gameplay recordings"
+   },
+   {
+    "type": "video",
+    "src": "https://cdn.artstation.com/p/video_sources/003/600/979/e3ca27ce58acf6564051ccd2f7bb8ae1-second.mp4",
+    "poster": "https://cdnb.artstation.com/p/assets/video_clips/images/104/576/397/large/edgar-payan-mesalles-ab1e8da3eb4a7d44125813b1cced0ade.jpg?1796378949"
+   },
+   {
+    "type": "video",
+    "src": "https://cdn.artstation.com/p/video_sources/003/600/980/6df762444ab94674fd6cbbd0c4045dcb-fifth.mp4",
+    "poster": "https://cdna.artstation.com/p/assets/video_clips/images/104/576/400/large/edgar-payan-mesalles-ed8691676959aa28329f631b09082923.jpg?1796378980"
+   },
+   {
+    "type": "video",
+    "src": "https://cdn.artstation.com/p/video_sources/003/600/981/8b5888e95a25ef20ed32c42bd1c4567f-fourth.mp4",
+    "poster": "https://cdnb.artstation.com/p/assets/video_clips/images/104/576/409/large/edgar-payan-mesalles-ba622e1b4d27d719d2fcc97ef004df08.jpg?1796379026"
+   }
   ],
-  "desc": "The Walking Dead: Aftermath by Swift Games.",
-  "url": "https://www.artstation.com/edgarpayanmesalles",
+  "desc": "The Walking Dead: Aftermath is a free-to-play mobile roguelite based on the AMC series and developed by Swift Games, the Ares Interactive studio behind Heroes vs. Hordes. You play as survivors like Rick, Daryl, and Michonne against hordes of walkers, hostile humans, and bosses. It's a Survivors-style horde game featuring short runs, auto-attack, and upgrades you choose during the run.\n\nMy responsibility on this project was to implement all kinds of visual elements—ranging from screens, UI, and their animations to 3D models, 3D animations, VFX, animation systems, lighting, shaders, as well as creating and dressing environments. All of this was done with the support of the team behind TWD: Aftermath.\n\n- You can check out more details about my 3D work here: https://www.artstation.com/artwork/V8B19Z\n\n- You can check out more details about my Envirnoments work here: https://www.artstation.com/artwork/b0VOvk\n\n- You can check out more details about my Technical work here: https://www.artstation.com/artwork/EYN2rv",
+  "tools": [
+   "Unity",
+   "Substance 3D Painter",
+   "Blender",
+   "Photoshop"
+  ],
+  "url": "https://www.artstation.com/artwork/zzzO64",
   "hidden": true
  },
  {
-  "id": "zombie-zappers",
+  "id": "egga3J",
   "title": "Zombie Zappers",
   "tag": "Mobile game · Arcade",
   "studio": "Swift Games · Arcade",
@@ -199,14 +300,33 @@ window.PROJECTS = [
   "cover": "assets/aistudio/zzicono_3413f408.webp",
   "banner": "assets/aistudio/zzportada_7df560dd.webp",
   "images": [
-   "assets/aistudio/zzportada_7df560dd.webp"
+   "https://cdnb.artstation.com/p/assets/images/images/104/577/625/large/edgar-payan-mesalles-roster1.jpg?1796381854",
+   "https://cdnb.artstation.com/p/assets/images/images/104/577/627/large/edgar-payan-mesalles-roster2.jpg?1796381857",
+   "https://cdna.artstation.com/p/assets/images/images/104/577/624/large/edgar-payan-mesalles-roster3.jpg?1796381850",
+   {
+    "type": "image",
+    "src": "https://cdnb.artstation.com/p/assets/images/images/104/577/621/large/edgar-payan-mesalles-zzconcepts.jpg?1796381847",
+    "caption": "Early game concepts"
+   },
+   "https://cdnb.artstation.com/p/assets/images/images/104/577/649/large/edgar-payan-mesalles-zombieshootemup-screenshot-8.jpg?1796381942",
+   "https://cdnb.artstation.com/p/assets/images/images/104/577/651/large/edgar-payan-mesalles-zombieshootemup-screenshot-5.jpg?1796381945",
+   "https://cdnb.artstation.com/p/assets/images/images/104/577/653/large/edgar-payan-mesalles-zombieshootemup-screenshot-4-1.jpg?1796381949",
+   "https://cdnb.artstation.com/p/assets/images/images/104/577/655/large/edgar-payan-mesalles-zombieshootemup-screenshot-9.jpg?1796381952",
+   "https://cdna.artstation.com/p/assets/images/images/104/577/656/large/edgar-payan-mesalles-zombieshootemup-screenshot-10.jpg?1796381956",
+   "https://cdnb.artstation.com/p/assets/images/images/104/577/663/large/edgar-payan-mesalles-cards.jpg?1796381962",
+   "https://cdnb.artstation.com/p/assets/images/images/104/577/667/large/edgar-payan-mesalles-levelupconcept.jpg?1796381967",
+   "https://cdnb.artstation.com/p/assets/images/images/104/577/671/large/edgar-payan-mesalles-levelconcept.jpg?1796381971"
   ],
-  "desc": "Zombie Zappers by Swift Games.",
-  "url": "https://www.artstation.com/edgarpayanmesalles",
+  "desc": "Zombie Zappers was a classic scrolling shooter for mobile devices, set in a fun apocalyptic world with zombies, skeletons, and aliens. As the sole artist on the project, I was responsible for all visual aspects of the game. It was a very fun project, and the game's art style was loved by everyone.",
+  "tools": [
+   "Unity",
+   "Photoshop"
+  ],
+  "url": "https://www.artstation.com/artwork/egga3J",
   "hidden": true
  },
  {
-  "id": "match-heroes-game",
+  "id": "kNngQA",
   "title": "Match Heroes",
   "tag": "Mobile game · Puzzles",
   "studio": "Swift Games · Puzzles",
@@ -217,10 +337,37 @@ window.PROJECTS = [
   "cover": "assets/aistudio/machicon_b66225c8.webp",
   "banner": "assets/aistudio/macheroportrait_348d9932.webp",
   "images": [
-   "assets/aistudio/macheroportrait_348d9932.webp"
+   "https://cdnb.artstation.com/p/assets/images/images/104/581/641/large/edgar-payan-mesalles-machero1.jpg?1796393654",
+   "https://cdnb.artstation.com/p/assets/images/images/104/581/651/large/edgar-payan-mesalles-machero2.jpg?1796393667",
+   "https://cdnb.artstation.com/p/assets/images/images/104/581/645/large/edgar-payan-mesalles-machero4.jpg?1796393660",
+   "https://cdnb.artstation.com/p/assets/images/images/104/581/644/large/edgar-payan-mesalles-machero5.jpg?1796393657",
+   "https://cdnb.artstation.com/p/assets/images/images/104/581/648/large/edgar-payan-mesalles-machero3.jpg?1796393664",
+   "https://cdnb.artstation.com/p/assets/images/images/104/581/799/large/edgar-payan-mesalles-machero6.jpg?1796394121",
+   "https://cdna.artstation.com/p/assets/images/images/086/137/058/original/edgar-payan-mesalles-idle.gif?1742467809",
+   "https://cdna.artstation.com/p/assets/images/images/086/137/064/original/edgar-payan-mesalles-run.gif?1742467815",
+   "https://cdnb.artstation.com/p/assets/images/images/086/137/049/original/edgar-payan-mesalles-buff.gif?1742467791",
+   "https://cdna.artstation.com/p/assets/images/images/086/137/054/original/edgar-payan-mesalles-defeat.gif?1742467800",
+   "https://cdnb.artstation.com/p/assets/images/images/086/137/055/original/edgar-payan-mesalles-hit.gif?1742467805",
+   "https://cdnb.artstation.com/p/assets/images/images/086/137/223/original/edgar-payan-mesalles-idle-warrior-1.gif?1742468099",
+   "https://cdna.artstation.com/p/assets/images/images/086/137/074/original/edgar-payan-mesalles-attack-warrior.gif?1742467834",
+   "https://cdnb.artstation.com/p/assets/images/images/086/137/081/original/edgar-payan-mesalles-defeated-warrior.gif?1742467845",
+   "https://cdnb.artstation.com/p/assets/images/images/086/137/087/original/edgar-payan-mesalles-shaman-spell.gif?1742467853",
+   "https://cdnb.artstation.com/p/assets/images/images/086/137/107/original/edgar-payan-mesalles-idle-rogue.gif?1742467892",
+   "https://cdna.artstation.com/p/assets/images/images/086/137/114/original/edgar-payan-mesalles-defeated-rogue.gif?1742467898",
+   "https://cdna.artstation.com/p/assets/images/images/086/137/122/original/edgar-payan-mesalles-idledart.gif?1742467913",
+   "https://cdna.artstation.com/p/assets/images/images/086/137/126/original/edgar-payan-mesalles-dart.gif?1742467922",
+   "https://cdna.artstation.com/p/assets/images/images/086/137/140/original/edgar-payan-mesalles-meleattack.gif?1742467949",
+   "https://cdna.artstation.com/p/assets/images/images/086/137/146/original/edgar-payan-mesalles-hitgoblin.gif?1742467956",
+   "https://cdnb.artstation.com/p/assets/images/images/104/581/739/large/edgar-payan-mesalles-macheroportrait.jpg?1796393899"
   ],
-  "desc": "Match Heroes by Swift Games.",
-  "url": "https://www.artstation.com/edgarpayanmesalles",
+  "desc": "Match Heroes was a casual game with 3D puzzle mechanics and classic RPG elements, set in a fantasy world featuring knights, goblins, and trolls. As the sole artist on the project, I was responsible for all visual aspects of the game. It was a very fun project, and I think the characters have a special charm.",
+  "tools": [
+   "Unity",
+   "Photoshop",
+   "Illustrator",
+   "Spine 2D"
+  ],
+  "url": "https://www.artstation.com/artwork/kNngQA",
   "hidden": true
  },
  {
@@ -252,7 +399,15 @@ window.PROJECTS = [
    "https://cdna.artstation.com/p/assets/images/images/083/672/916/large/edgar-payan-mesalles-scene2.jpg?1736508411"
   ],
   "desc": "In this project, I worked with the Deal or No Deal brand to create a video game based on the TV show. We developed a version with more casual and GO! mechanics to make it work better on mobile devices. I was the lead responsible for the artistic aspects of the game.\n\nYou can find the game on the App Store and Play Store.",
+  "tools": [
+   "Unity",
+   "Blender",
+   "Spine 2D",
+   "Photoshop",
+   "Illustrator"
+  ],
   "url": "https://www.artstation.com/artwork/988gzo",
+  "detailsEnabled": true,
   "hidden": true
  },
  {
@@ -333,17 +488,21 @@ window.PROJECTS = [
   ],
   "desc": "Party Games (Super Monster Party) is a casual game developed by TellmeWow. Play with up to 4 friends or bots on a big board, with a fun mini game every time a player moves.\n\nI was the main designer and artist on the project (game design, UI design, UX, 2D design, 3D modeling, character design, animations and FX).\n\nParty Games won the Best Basque Game Award 2022 at the BIG conference (Fun & Serious Games Festival).",
   "url": "https://www.artstation.com/artwork/PeKWDZ",
-  "hidden": true
+  "hidden": true,
+  "gamesHidden": true
  },
  {
   "id": "xYOD9O",
-  "title": "Super Monster Party",
+  "title": "Party Games",
   "tag": "Mobile game · Lead artist & designer",
+  "studio": "Tellmewow · Party",
+  "rating": "5.0",
   "cats": [
    "games",
    "3d"
   ],
-  "cover": "https://cdnb.artstation.com/p/assets/covers/images/047/155/709/large/edgar-payan-mesalles-edgar-payan-mesalles-icon5.jpg?1646897543",
+  "cover": "assets/aistudio/pgicon_9924513e.webp",
+  "banner": "assets/aistudio/pgportada_b4410037.webp",
   "images": [
    "https://cdna.artstation.com/p/assets/images/images/047/156/072/large/edgar-payan-mesalles-icon4.jpg?1646898905",
    "https://cdna.artstation.com/p/assets/images/images/047/155/648/large/edgar-payan-mesalles-5.jpg?1646897234",
@@ -399,8 +558,7 @@ window.PROJECTS = [
   ],
   "desc": "Party Games (Super Monster Party) is a casual game for kids developed by TellmeWow. Play with up to 4 friends or bots on a big board, Mario Party style, with a fun mini game every time a player moves.\n\nI was the main designer and artist on the project (game design, UI design, UX, 2D design, 3D modeling, character design, animations and FX).",
   "url": "https://www.artstation.com/artwork/xYOD9O",
-  "hidden": true,
-  "gamesHidden": true
+  "hidden": true
  },
  {
   "id": "vDgYVA",
@@ -745,14 +903,42 @@ window.PROJECTS = [
   "banner": "assets/aistudio/sbport_bd658d00.webp"
  },
  {
-  "id": "9eGbQo",
+  "id": "0XNqrK",
   "title": "The Harvest",
   "tag": "PC game · 3D prop",
+  "studio": "The Breach Studios · Multiplayer",
+  "rating": "4.9",
   "cats": [
    "games",
    "3d"
   ],
   "cover": "assets/aistudio/breachicon_ddbb66d6.webp",
+  "banner": "assets/aistudio/brachport_6e490b41.webp",
+  "images": [
+   "https://cdnb.artstation.com/p/assets/images/images/026/894/201/large/edgar-payan-mesalles-duke1.jpg?1590013673",
+   "https://cdna.artstation.com/p/assets/images/images/028/537/418/large/edgar-payan-mesalles-1.jpg?1594754630",
+   "https://cdnb.artstation.com/p/assets/images/images/028/537/425/large/edgar-payan-mesalles-2.jpg?1594754634",
+   "https://cdnb.artstation.com/p/assets/images/images/028/537/427/large/edgar-payan-mesalles-3.jpg?1594754639",
+   "https://cdna.artstation.com/p/assets/images/images/028/537/432/large/edgar-payan-mesalles-4.jpg?1594754643",
+   "https://cdnb.artstation.com/p/assets/images/images/028/537/437/large/edgar-payan-mesalles-5.jpg?1594754648",
+   "https://cdna.artstation.com/p/assets/images/images/028/537/508/large/edgar-payan-mesalles-duke4.jpg?1594754799",
+   "https://cdna.artstation.com/p/assets/images/images/028/537/450/large/edgar-payan-mesalles-8.jpg?1594754664",
+   "https://cdnb.artstation.com/p/assets/images/images/028/537/447/large/edgar-payan-mesalles-7.jpg?1594754658",
+   "https://cdnb.artstation.com/p/assets/images/images/028/537/443/large/edgar-payan-mesalles-6.jpg?1594754652"
+  ],
+  "desc": "The Harvest, made while I worked at The Breach Studios (Barcelona). My job was modeling props for some of the game's characters, in this case Duke's rocket launcher: low poly and high poly, supporting the main 3D character artist. Character and weapon designed by Guillem Serret. The textures shown here are mine; in-game textures differ.",
+  "url": "https://www.artstation.com/artwork/0XNqrK",
+  "hidden": true
+ },
+ {
+  "id": "9eGbQo",
+  "title": "The Harvest — Kira's Gun",
+  "tag": "PC game · 3D prop",
+  "cats": [
+   "games",
+   "3d"
+  ],
+  "cover": "https://cdna.artstation.com/p/assets/covers/images/028/385/640/large/edgar-payan-mesalles-icon.jpg",
   "images": [
    "https://cdnb.artstation.com/p/assets/images/images/026/894/295/large/edgar-payan-mesalles-k3.jpg?1590013908",
    "https://cdnb.artstation.com/p/assets/images/images/028/385/643/large/edgar-payan-mesalles-1.jpg?1594313848",
@@ -767,9 +953,7 @@ window.PROJECTS = [
   "desc": "The Harvest, made while I worked at The Breach Studios (Barcelona). My job was modeling props for some of the game's characters, in this case Kira's gun: low poly and high poly, supporting the main 3D character artist. Character and gun designed by Guillem Serret. The textures shown here are mine; in-game textures differ.",
   "url": "https://www.artstation.com/artwork/9eGbQo",
   "hidden": true,
-  "studio": "The Breach Studios · Multiplayer",
-  "rating": "4.9",
-  "banner": "assets/aistudio/brachport_6e490b41.webp"
+  "gamesHidden": true
  },
  {
   "id": "8lL51E",
@@ -893,32 +1077,6 @@ window.PROJECTS = [
   ],
   "desc": "Images from a game proposal to Rovio made at The Breach Studios, for a new casual Angry Birds game. It didn't go ahead, but I loved drawing the crazy birds. All rights of the Angry Birds franchise belong to Rovio.",
   "url": "https://www.artstation.com/artwork/zAL514",
-  "hidden": true,
-  "gamesHidden": true
- },
- {
-  "id": "0XNqrK",
-  "title": "The Harvest — Duke's Rocket Launcher",
-  "tag": "PC game · 3D prop",
-  "cats": [
-   "games",
-   "3d"
-  ],
-  "cover": "https://cdna.artstation.com/p/assets/covers/images/028/537/604/large/edgar-payan-mesalles-edgar-payan-mesalles-icon.jpg?1594755054",
-  "images": [
-   "https://cdnb.artstation.com/p/assets/images/images/026/894/201/large/edgar-payan-mesalles-duke1.jpg?1590013673",
-   "https://cdna.artstation.com/p/assets/images/images/028/537/418/large/edgar-payan-mesalles-1.jpg?1594754630",
-   "https://cdnb.artstation.com/p/assets/images/images/028/537/425/large/edgar-payan-mesalles-2.jpg?1594754634",
-   "https://cdnb.artstation.com/p/assets/images/images/028/537/427/large/edgar-payan-mesalles-3.jpg?1594754639",
-   "https://cdna.artstation.com/p/assets/images/images/028/537/432/large/edgar-payan-mesalles-4.jpg?1594754643",
-   "https://cdnb.artstation.com/p/assets/images/images/028/537/437/large/edgar-payan-mesalles-5.jpg?1594754648",
-   "https://cdna.artstation.com/p/assets/images/images/028/537/508/large/edgar-payan-mesalles-duke4.jpg?1594754799",
-   "https://cdna.artstation.com/p/assets/images/images/028/537/450/large/edgar-payan-mesalles-8.jpg?1594754664",
-   "https://cdnb.artstation.com/p/assets/images/images/028/537/447/large/edgar-payan-mesalles-7.jpg?1594754658",
-   "https://cdnb.artstation.com/p/assets/images/images/028/537/443/large/edgar-payan-mesalles-6.jpg?1594754652"
-  ],
-  "desc": "The Harvest, made while I worked at The Breach Studios (Barcelona). My job was modeling props for some of the game's characters, in this case Duke's rocket launcher: low poly and high poly, supporting the main 3D character artist. Character and weapon designed by Guillem Serret. The textures shown here are mine; in-game textures differ.",
-  "url": "https://www.artstation.com/artwork/0XNqrK",
   "hidden": true,
   "gamesHidden": true
  },

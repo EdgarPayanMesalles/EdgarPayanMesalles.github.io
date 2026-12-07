@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=26">
+  <link rel="stylesheet" href="styles.css?v=32">
 </head>
 <body>
 
@@ -29,13 +29,12 @@
 
   <!-- ===== HERO: full-screen art + vertical dark panel ===== -->
   <header class="hero" id="top">
-    <div class="hero-slides" aria-hidden="true">
-      <div class="slide is-active" style="background-image:url('hero-mars.jpg?v=2')"></div>
-      <div class="slide" style="background-image:url('webBigB.jpg')"></div>
-      <div class="slide" style="background-image:url('hero-gun.jpg?v=2')"></div>
-      <div class="slide" style="background-image:url('hero-partyludo.jpg?v=2')"></div>
+    <div class="hero-slides">
+      <a class="slide is-active" href="https://www.artstation.com/artwork/w8BgBw" target="_blank" rel="noopener noreferrer" aria-label="View Sci-Fi Mars on ArtStation" style="background-image:url('hero-mars.jpg?v=2')"></a>
+      <a class="slide" href="https://www.artstation.com/artwork/b0VOvk" target="_blank" rel="noopener noreferrer" aria-label="View project on ArtStation" tabindex="-1" aria-hidden="true" style="background-image:url('webBigB.jpg')"></a>
+      <a class="slide" href="https://www.artstation.com/artwork/9eGbQo" target="_blank" rel="noopener noreferrer" aria-label="View The Harvest on ArtStation" tabindex="-1" aria-hidden="true" style="background-image:url('hero-gun.jpg?v=2')"></a>
+      <a class="slide" href="https://www.artstation.com/artwork/vDgYVA" target="_blank" rel="noopener noreferrer" aria-label="View Party Ludo 3D Animation on ArtStation" tabindex="-1" aria-hidden="true" style="background-image:url('hero-partyludo.jpg?v=2')"></a>
     </div>
-
 
     <div class="slide-dots" aria-hidden="true"></div>
   </header>
@@ -417,7 +416,8 @@
         <p class="viewer-tag" id="v-tag"></p>
         <h2 id="v-title"></h2>
         <p class="viewer-desc" id="v-desc"></p>
-        <a class="viewer-link" id="v-link" target="_blank" rel="noopener">View on ArtStation ↗</a>
+        <p class="viewer-tools" id="v-tools" hidden></p>
+        <a class="viewer-link" id="v-link" target="_blank" rel="noopener noreferrer">ArtStation</a>
       </header>
       <div class="viewer-images" id="v-images"></div>
       <nav class="viewer-nav">
@@ -427,7 +427,7 @@
     </div>
   </div>
 
-  <script src="data.js?v=40"></script>
-  <script src="script.js?v=28"></script>
+  <script src="data.js?v=48"></script>
+  <script src="script.js?v=34"></script>
 </body>
 </html>
